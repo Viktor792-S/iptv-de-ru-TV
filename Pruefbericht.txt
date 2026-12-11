@@ -1,6 +1,6 @@
 Geprueft: 1703
-Erreichbar: 1141
-Nicht erreichbar: 562
+Erreichbar: 1139
+Nicht erreichbar: 564
 Sender in IBO Playlist: 1703
 Automatisch entfernte Sender: 0
 
@@ -442,7 +442,7 @@ ERREICHBAR: #EXTINF:-1 tvg-id="Channel8International.ru" tvg-logo="https://i.img
 ERREICHBAR: #EXTINF:-1 tvg-id="Channel8Krasnoyarsk.ru" tvg-logo="https://i.imgur.com/q3JCAC3.png" group-title="RU • 01 Основные",Channel 8 Krasnoyarsk
 ERREICHBAR: #EXTINF:-1 tvg-id="Channel8Novosibirsk.ru" tvg-logo="https://i.imgur.com/eHGETvU.png" group-title="RU • 01 Основные",Channel 8 Novosibirsk
 ERREICHBAR: #EXTINF:-1 tvg-id="Channel16.ru" tvg-logo="https://i.imgur.com/7tNDKHe.png" group-title="RU • 01 Основные",Channel-16
-NACHPRUEFUNG: #EXTINF:-1 tvg-id="CityEdenTV.ru" tvg-logo="https://i.imgur.com/X9kACKi.png" group-title="RU • 01 Основные",City Eden TV
+ERREICHBAR: #EXTINF:-1 tvg-id="CityEdenTV.ru" tvg-logo="https://i.imgur.com/X9kACKi.png" group-title="RU • 01 Основные",City Eden TV
 ERREICHBAR: #EXTINF:-1 tvg-id="Enisey.ru" tvg-logo="https://i.imgur.com/57deE7f.png" group-title="RU • 01 Основные",Enisey
 ERREICHBAR: #EXTINF:-1 tvg-id="Eurasia.ru" tvg-logo="https://i.imgur.com/4JUHIVS.png" group-title="RU • 01 Основные",Eurasia
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="Gribuvisuzinat.lv" tvg-logo="" group-title="RU • 01 Основные",Gribu visu zinat
@@ -781,7 +781,7 @@ NACHPRUEFUNG: #EXTINF:-1 tvg-id="TVRUSPlus.de" tvg-logo="https://www.lyngsat.com
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="vijuPlusSerial.ru" tvg-logo="https://i.imgur.com/8yXZET5.png" group-title="RU • 04 Сериалы",viju+ Serial
 ERREICHBAR: #EXTINF:-1 tvg-id="AstrahanRuSport.ru" tvg-logo="https://i.imgur.com/BKaEtqL.png" group-title="RU • 05 Спорт",Astrahan.Ru Sport
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="Belarus5.by" tvg-logo="https://i.imgur.com/NJsRFud.png" group-title="RU • 05 Спорт",Belarus-5 (HD)
-ERREICHBAR: #EXTINF:-1 tvg-id="Belarus5.by" tvg-logo="https://i.imgur.com/NJsRFud.png" group-title="RU • 05 Спорт",Belarus-5 (Internet)
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="Belarus5.by" tvg-logo="https://i.imgur.com/NJsRFud.png" group-title="RU • 05 Спорт",Belarus-5 (Internet)
 ERREICHBAR: #EXTINF:-1 tvg-id="Belarus5.by" tvg-logo="https://i.imgur.com/NJsRFud.png" group-title="RU • 05 Спорт",Belarus-5 (SD)
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="BoksTV.ru" tvg-logo="https://i.imgur.com/R1UjyfX.png" group-title="RU • 05 Спорт",Boks TV
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="ExtremeSportsChannel.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f0/Extreme_Sports_Channel.svg/960px-Extreme_Sports_Channel.svg.png" group-title="RU • 05 Спорт",Extreme Sports Channel
@@ -801,7 +801,7 @@ NACHPRUEFUNG: #EXTINF:-1 tvg-id="RussianExtreme.ru" tvg-logo="https://i.imgur.co
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="SetantaSports1Eurasia.ie" tvg-logo="https://i.imgur.com/zlJK7ca.png" group-title="RU • 05 Спорт",Setanta Sports 1 Eurasia
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="SetantaSports2Eurasia.ie" tvg-logo="https://i.imgur.com/ouHunnK.png" group-title="RU • 05 Спорт",Setanta Sports 2 Eurasia
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="Sport1Baltic.ua" tvg-logo="https://i.imgur.com/aBY7QK4.png" group-title="RU • 05 Спорт",Sport 1 Baltic
-NACHPRUEFUNG: #EXTINF:-1 tvg-id="Sportivnyy.ru" tvg-logo="https://i.imgur.com/ujS6mMo.png" group-title="RU • 05 Спорт",Sportivnyy
+ERREICHBAR: #EXTINF:-1 tvg-id="Sportivnyy.ru" tvg-logo="https://i.imgur.com/ujS6mMo.png" group-title="RU • 05 Спорт",Sportivnyy
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="StartTriumf.ru" tvg-logo="https://i.imgur.com/L9jTieL.png" group-title="RU • 05 Спорт",Start Triumf
 ERREICHBAR: #EXTINF:-1 tvg-id="TraceSportStars.fr" tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="RU • 05 Спорт",Trace Sport Stars (Russia)
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="UDAR.ru" tvg-logo="https://mt.media/upload/iblock/2b3/2b3cf99141bf7f99cda377eec62ec084.png" group-title="RU • 05 Спорт",UDAR
@@ -824,7 +824,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 05 Спорт", Setanta Sports 2
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 05 Спорт", Старт
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 05 Спорт", Старт Баскет
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 05 Спорт", Старт Триумф
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 05 Спорт", Спорт
+ERREICHBAR: #EXTINF:-1 group-title="RU • 05 Спорт", Спорт
 ERREICHBAR: #EXTINF:-1 group-title="RU • 05 Спорт", Viju+ Sport
 ERREICHBAR: #EXTINF:-1 group-title="RU • 05 Спорт", MMA (2)
 ERREICHBAR: #EXTINF:-1 group-title="RU • 05 Спорт", КХЛ KHL 
@@ -905,7 +905,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 06 Детские", Gulli Girl
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 06 Детские", Gulli Girl (2)
 ERREICHBAR: #EXTINF:-1 group-title="RU • 06 Детские", Капитан Фантастика
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 06 Детские", Плюс минус 16
-ERREICHBAR: #EXTINF:-1 tvg-id="100NEWS.ua" tvg-logo="https://i.imgur.com/bSXKdK5.png" group-title="RU • 07 Новости",100% NEWS
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="100NEWS.ua" tvg-logo="https://i.imgur.com/bSXKdK5.png" group-title="RU • 07 Новости",100% NEWS
 ERREICHBAR: #EXTINF:-1 tvg-id="360News.ru" tvg-logo="https://i.imgur.com/YXDeX8q.png" group-title="RU • 07 Новости",360° News
 ERREICHBAR: #EXTINF:-1 tvg-id="Astrahan24.ru" tvg-logo="https://i.imgur.com/9WcnjQN.png" group-title="RU • 07 Новости",Astrahan 24
 ERREICHBAR: #EXTINF:-1 tvg-id="Belarus24.by" tvg-logo="https://i.imgur.com/BP7tY6F.png" group-title="RU • 07 Новости",Belarus-24 (HD)
@@ -924,7 +924,7 @@ ERREICHBAR: #EXTINF:-1 tvg-id="KrikTV.ru" tvg-logo="https://i.imgur.com/rtuChZR.
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="Legendarnyy24.ru" tvg-logo="https://i.imgur.com/z9t6x8B.png" group-title="RU • 07 Новости",Legendarnyy 24
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="Millet.ru" tvg-logo="https://i.imgur.com/hUjLRLy.png" group-title="RU • 07 Новости",Millet
 ERREICHBAR: #EXTINF:-1 tvg-id="Mir24.ru" tvg-logo="https://i.imgur.com/dj9c8Yd.png" group-title="RU • 07 Новости",Mir 24
-ERREICHBAR: #EXTINF:-1 tvg-id="ObshchestvennoeNezavisimoeTelevidenie.ua" tvg-logo="https://i.imgur.com/jFP50g2.png" group-title="RU • 07 Новости",Obshchestvennoe Nezavisimoe Televidenie
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="ObshchestvennoeNezavisimoeTelevidenie.ua" tvg-logo="https://i.imgur.com/jFP50g2.png" group-title="RU • 07 Новости",Obshchestvennoe Nezavisimoe Televidenie
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="OstWest.de" tvg-logo="https://i.imgur.com/nSQWo49.png" group-title="RU • 07 Новости",Ost West
 ERREICHBAR: #EXTINF:-1 tvg-id="PerviyInformationniy.by" tvg-logo="https://i.imgur.com/eIiXRAI.png" group-title="RU • 07 Новости",Perviy Informationniy
 ERREICHBAR: #EXTINF:-1 tvg-id="PervyyRespublikanskiy.ru" tvg-logo="https://i.imgur.com/ti4OMBv.png" group-title="RU • 07 Новости",Pervyy Respublikanskiy
@@ -996,7 +996,7 @@ NACHPRUEFUNG: #EXTINF:-1 tvg-id="RadioHit.ru" tvg-logo="https://i.imgur.com/5xKq
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="RadioShanson.ru" tvg-logo="https://i.imgur.com/lbqM3K2.png" group-title="RU • 08 Музыка",Radio Shanson
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="RussianMusicBox.ru" tvg-logo="https://i.imgur.com/ZkJ3Rh9.png" group-title="RU • 08 Музыка",Russian MusicBox
 ERREICHBAR: #EXTINF:-1 tvg-id="ShansonTV.ru" tvg-logo="https://i.imgur.com/Fk4sd8t.png" group-title="RU • 08 Музыка",Shanson TV
-ERREICHBAR: #EXTINF:-1 tvg-id="SONGTVRussia.ru" tvg-logo="https://i.imgur.com/nM7LbmV.png" group-title="RU • 08 Музыка",SONGTV Russia
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="SONGTVRussia.ru" tvg-logo="https://i.imgur.com/nM7LbmV.png" group-title="RU • 08 Музыка",SONGTV Russia
 ERREICHBAR: #EXTINF:-1 tvg-id="StranaFM.ru" tvg-logo="https://i.imgur.com/WsPlKJJ.png" group-title="RU • 08 Музыка",Strana FM
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="VIVARussia.ru" tvg-logo="https://i.imgur.com/OFhQQCD.png" group-title="RU • 08 Музыка",VIVA Russia
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="Zhara.ru" tvg-logo="https://i.imgur.com/41K9Y2s.png" group-title="RU • 08 Музыка",Zhara
@@ -1487,7 +1487,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", TopMom
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", TopMoment Live
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Назад в СССР
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", InMuNa
-ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", VHS кино
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", VHS кино
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Cinema Time
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", IGROComp
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Kycman
