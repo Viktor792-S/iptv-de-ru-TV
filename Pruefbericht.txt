@@ -1,6 +1,6 @@
 Geprueft: 1703
-Erreichbar: 1139
-Nicht erreichbar: 564
+Erreichbar: 1137
+Nicht erreichbar: 566
 Sender in IBO Playlist: 1703
 Automatisch entfernte Sender: 0
 
@@ -478,7 +478,7 @@ NACHPRUEFUNG: #EXTINF:-1 tvg-id="OTR.ru" tvg-logo="https://upload.wikimedia.org/
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="PerviyKrymskiy.ru" tvg-logo="https://i.imgur.com/i6hg7QG.png" group-title="RU • 01 Основные",Perviy Krymskiy
 ERREICHBAR: #EXTINF:-1 tvg-id="Radio1.ru" tvg-logo="https://radiopotok.ru/f/station/512/1812.png" group-title="RU • 01 Основные",Radio 1
 ERREICHBAR: #EXTINF:-1 tvg-id="RadioRossii.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Radio_Rossii_logo.svg/1920px-Radio_Rossii_logo.svg.png" group-title="RU • 01 Основные",Radio Rossii
-ERREICHBAR: #EXTINF:-1 tvg-id="Rossiya1Vainah.ru" tvg-logo="https://i.imgur.com/GnbNG0r.png" group-title="RU • 01 Основные",Rossiya 1 Vainah
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="Rossiya1Vainah.ru" tvg-logo="https://i.imgur.com/GnbNG0r.png" group-title="RU • 01 Основные",Rossiya 1 Vainah
 ERREICHBAR: #EXTINF:-1 tvg-id="RTVi.ru" tvg-logo="https://i.imgur.com/1AEhXyS.png" group-title="RU • 01 Основные",RTVi
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="RTViFTA.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/RTVI_Logo_magenta_fill_2021.png/960px-RTVI_Logo_magenta_fill_2021.png?_=20220324153839" group-title="RU • 01 Основные",RTVi FTA
 ERREICHBAR: #EXTINF:-1 tvg-id="RTViUS.us" tvg-logo="https://www.einpresswire.com/image/large/960869/logo-rtvi-us.png#676x536" group-title="RU • 01 Основные",RTVi US
@@ -751,7 +751,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", Star Cinema
 ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", Киносезон
 ERREICHBAR: #EXTINF:-0 group-title="RU • 03 Фильмы", Пёс
 ERREICHBAR: #EXTINF:-0 group-title="RU • 03 Фильмы", Скорая помощь
-ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", TV12
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы", TV12
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы", KinoLiving
 ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы" tvg-id="viasat-history" tvg-logo="https://ngrch.github.io/iptv/logos/viju_history.png", Viju History
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы" tvg-id="viasat-history" tvg-logo="https://ngrch.github.io/iptv/logos/viju_history.png", Viju History (2)
