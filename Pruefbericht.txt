@@ -83,7 +83,7 @@ NACHPRUEFUNG: #EXTINF:-1 tvg-id="TVRheintal.ch" tvg-logo="https://i.imgur.com/8P
 ERREICHBAR: #EXTINF:-1 tvg-id="WDRFernsehen.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="DE • 01 Hauptsender",WDR Fernsehen (Aachen)
 ERREICHBAR: #EXTINF:-1 tvg-id="WDRFernsehen.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="DE • 01 Hauptsender",WDR Fernsehen (Bielefeld)
 ERREICHBAR: #EXTINF:-1 tvg-id="WDRFernsehen.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="DE • 01 Hauptsender",WDR Fernsehen (Bonn)
-ERREICHBAR: #EXTINF:-1 tvg-id="WDRFernsehen.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="DE • 01 Hauptsender",WDR Fernsehen (Dortmund)
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="WDRFernsehen.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="DE • 01 Hauptsender",WDR Fernsehen (Dortmund)
 ERREICHBAR: #EXTINF:-1 tvg-id="WDRFernsehen.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="DE • 01 Hauptsender",WDR Fernsehen (Duisburg)
 ERREICHBAR: #EXTINF:-1 tvg-id="WDRFernsehen.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="DE • 01 Hauptsender",WDR Fernsehen (Dusseldorf)
 ERREICHBAR: #EXTINF:-1 tvg-id="WDRFernsehen.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="DE • 01 Hauptsender",WDR Fernsehen (Essen)
@@ -751,7 +751,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", Star Cinema
 ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", Киносезон
 ERREICHBAR: #EXTINF:-0 group-title="RU • 03 Фильмы", Пёс
 ERREICHBAR: #EXTINF:-0 group-title="RU • 03 Фильмы", Скорая помощь
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы", TV12
+ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", TV12
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы", KinoLiving
 ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы" tvg-id="viasat-history" tvg-logo="https://ngrch.github.io/iptv/logos/viju_history.png", Viju History
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы" tvg-id="viasat-history" tvg-logo="https://ngrch.github.io/iptv/logos/viju_history.png", Viju History (2)
@@ -905,7 +905,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 06 Детские", Gulli Girl
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 06 Детские", Gulli Girl (2)
 ERREICHBAR: #EXTINF:-1 group-title="RU • 06 Детские", Капитан Фантастика
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 06 Детские", Плюс минус 16
-NACHPRUEFUNG: #EXTINF:-1 tvg-id="100NEWS.ua" tvg-logo="https://i.imgur.com/bSXKdK5.png" group-title="RU • 07 Новости",100% NEWS
+ERREICHBAR: #EXTINF:-1 tvg-id="100NEWS.ua" tvg-logo="https://i.imgur.com/bSXKdK5.png" group-title="RU • 07 Новости",100% NEWS
 ERREICHBAR: #EXTINF:-1 tvg-id="360News.ru" tvg-logo="https://i.imgur.com/YXDeX8q.png" group-title="RU • 07 Новости",360° News
 ERREICHBAR: #EXTINF:-1 tvg-id="Astrahan24.ru" tvg-logo="https://i.imgur.com/9WcnjQN.png" group-title="RU • 07 Новости",Astrahan 24
 ERREICHBAR: #EXTINF:-1 tvg-id="Belarus24.by" tvg-logo="https://i.imgur.com/BP7tY6F.png" group-title="RU • 07 Новости",Belarus-24 (HD)
@@ -924,7 +924,7 @@ ERREICHBAR: #EXTINF:-1 tvg-id="KrikTV.ru" tvg-logo="https://i.imgur.com/rtuChZR.
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="Legendarnyy24.ru" tvg-logo="https://i.imgur.com/z9t6x8B.png" group-title="RU • 07 Новости",Legendarnyy 24
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="Millet.ru" tvg-logo="https://i.imgur.com/hUjLRLy.png" group-title="RU • 07 Новости",Millet
 ERREICHBAR: #EXTINF:-1 tvg-id="Mir24.ru" tvg-logo="https://i.imgur.com/dj9c8Yd.png" group-title="RU • 07 Новости",Mir 24
-NACHPRUEFUNG: #EXTINF:-1 tvg-id="ObshchestvennoeNezavisimoeTelevidenie.ua" tvg-logo="https://i.imgur.com/jFP50g2.png" group-title="RU • 07 Новости",Obshchestvennoe Nezavisimoe Televidenie
+ERREICHBAR: #EXTINF:-1 tvg-id="ObshchestvennoeNezavisimoeTelevidenie.ua" tvg-logo="https://i.imgur.com/jFP50g2.png" group-title="RU • 07 Новости",Obshchestvennoe Nezavisimoe Televidenie
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="OstWest.de" tvg-logo="https://i.imgur.com/nSQWo49.png" group-title="RU • 07 Новости",Ost West
 ERREICHBAR: #EXTINF:-1 tvg-id="PerviyInformationniy.by" tvg-logo="https://i.imgur.com/eIiXRAI.png" group-title="RU • 07 Новости",Perviy Informationniy
 ERREICHBAR: #EXTINF:-1 tvg-id="PervyyRespublikanskiy.ru" tvg-logo="https://i.imgur.com/ti4OMBv.png" group-title="RU • 07 Новости",Pervyy Respublikanskiy
@@ -1499,7 +1499,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", KinoMi
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Тоха Киноман
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Тоха Стрим
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Осторожно Модерн
-ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", У края бездны
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", У края бездны
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", MAX
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", NEZABUDKA
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", FRXNKL1N
@@ -1523,7 +1523,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Мода и стиль", НТВ С
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Мода и стиль", Fashion
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Мода и стиль", Fashion (2)
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Мода и стиль", Fashion (3)
-ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Мода и стиль", World Fashion
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Мода и стиль", World Fashion
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Мода и стиль", World Fashion (2)
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Мода и стиль", Luxury
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Охота и рыбалка", 555 Hunt Fishing TV
