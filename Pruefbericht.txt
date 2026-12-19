@@ -1,6 +1,6 @@
 Geprueft: 1703
-Erreichbar: 1108
-Nicht erreichbar: 595
+Erreichbar: 1111
+Nicht erreichbar: 592
 Sender in IBO Playlist: 1703
 Automatisch entfernte Sender: 0
 
@@ -265,7 +265,7 @@ ERREICHBAR: #EXTINF:-1 tvg-id="KTV.at" tvg-logo="https://i.imgur.com/RYbR4Sf.png
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="KaufBeiTV.de" tvg-logo="https://i.imgur.com/CVJWiM0.png" group-title="DE • 12 Sonstige",KaufBei TV
 ERREICHBAR: #EXTINF:-1 tvg-id="KITTV.at" tvg-logo="https://i.imgur.com/5rDo1Za.png" group-title="DE • 12 Sonstige",KIT-TV
 ERREICHBAR: #EXTINF:-1 tvg-id="KulturMD.de" tvg-logo="https://i.imgur.com/io7cJ1Z.png" group-title="DE • 12 Sonstige",KulturMD
-ERREICHBAR: #EXTINF:-1 tvg-id="labor14.de" tvg-logo="https://www.tlm.de/assets/uploads/general/Sonstiges/LogoExt/_500xAUTO_crop_center-center_none/21labor14.jpg" group-title="DE • 12 Sonstige",labor14
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="labor14.de" tvg-logo="https://www.tlm.de/assets/uploads/general/Sonstiges/LogoExt/_500xAUTO_crop_center-center_none/21labor14.jpg" group-title="DE • 12 Sonstige",labor14
 ERREICHBAR: #EXTINF:-1 tvg-id="LightChannel.de" tvg-logo="https://i.imgur.com/0OmBlfE.png" group-title="DE • 12 Sonstige",Light Channel
 ERREICHBAR: #EXTINF:-1 tvg-id="Meteonews.ch" tvg-logo="https://i.imgur.com/YtYhbJD.png" group-title="DE • 12 Sonstige",Meteonews
 ERREICHBAR: #EXTINF:-1 tvg-id="ORFIII.at" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/ORF_III_Logo_Monochrom.svg/960px-ORF_III_Logo_Monochrom.svg.png" group-title="DE • 12 Sonstige",ORF III
@@ -286,7 +286,7 @@ NACHPRUEFUNG: #EXTINF:-1 tvg-id="QS24tv.ch" tvg-logo="https://i.ibb.co/qnBDjtC/L
 ERREICHBAR: #EXTINF:-1 tvg-id="QVC.de" tvg-logo="https://i.imgur.com/EybRtsI.png" group-title="DE • 12 Sonstige",QVC
 ERREICHBAR: #EXTINF:-1 tvg-id="QVCStyle.de" tvg-logo="https://i.imgur.com/DwdkHGj.png" group-title="DE • 12 Sonstige",QVC Style
 ERREICHBAR: #EXTINF:-1 tvg-id="QVCZwei.de" tvg-logo="https://i.imgur.com/f94kPed.png" group-title="DE • 12 Sonstige",QVC Zwei
-NACHPRUEFUNG: #EXTINF:-1 tvg-id="R9.at" tvg-logo="https://i.imgur.com/SVJiXxh.png" group-title="DE • 12 Sonstige",R9
+ERREICHBAR: #EXTINF:-1 tvg-id="R9.at" tvg-logo="https://i.imgur.com/SVJiXxh.png" group-title="DE • 12 Sonstige",R9
 ERREICHBAR: #EXTINF:-1 tvg-id="Radio3i.ch" tvg-logo="https://i.imgur.com/0Kmh49G.png" group-title="DE • 12 Sonstige",Radio 3i
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="RadioBremenFernsehen.de" tvg-logo="https://i.imgur.com/wsTOcuX.png" group-title="DE • 12 Sonstige",Radio Bremen Fernsehen
 ERREICHBAR: #EXTINF:-1 tvg-id="RaiSudtirol.it" tvg-logo="https://i.imgur.com/Z3npd4M.png" group-title="DE • 12 Sonstige",Rai Sudtirol
@@ -344,7 +344,7 @@ ERREICHBAR: #EXTINF:-1 tvg-id="TV38SudostNiedersachen.de" tvg-logo="https://i.im
 ERREICHBAR: #EXTINF:-1 tvg-id="TVA.de" tvg-logo="https://i.imgur.com/Gg6d4Jb.png" group-title="DE • 12 Sonstige",TVA
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="Unserding.de" tvg-logo="https://i.imgur.com/4j4MZTT.png" group-title="DE • 12 Sonstige",Unserding
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="UpperaBalkan.at" tvg-logo="https://i.imgur.com/eqcmi5G.png" group-title="DE • 12 Sonstige",Uppera Balkan
-NACHPRUEFUNG: #EXTINF:-1 tvg-id="W24.at" tvg-logo="https://i.imgur.com/FpVNrxk.png" group-title="DE • 12 Sonstige",W24
+ERREICHBAR: #EXTINF:-1 tvg-id="W24.at" tvg-logo="https://i.imgur.com/FpVNrxk.png" group-title="DE • 12 Sonstige",W24
 ERREICHBAR: #EXTINF:-1 tvg-id="WeltderWunderTV.de" tvg-logo="https://i.imgur.com/DLXssJe.png" group-title="DE • 12 Sonstige",Welt der Wunder TV
 ERREICHBAR: #EXTINF:-1 group-title="RU • 01 Основные" tvg-id="rossia1" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_1.png", Россия 1
 ERREICHBAR: #EXTINF:-1 group-title="RU • 01 Основные" tvg-id="rossia1" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_1.png", Россия 1 (2)
@@ -433,7 +433,7 @@ NACHPRUEFUNG: #EXTINF:-1 tvg-id="BaltiTV.md" tvg-logo="https://i.imgur.com/S1vEq
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="Bashkortostan24.ru" tvg-logo="https://i.imgur.com/s34Wtz6.png" group-title="RU • 01 Основные",Bashkortostan 24
 ERREICHBAR: #EXTINF:-1 tvg-id="Belarus1.by" tvg-logo="https://i.imgur.com/sUD9t5j.png" group-title="RU • 01 Основные",Belarus-1 (HD)
 ERREICHBAR: #EXTINF:-1 tvg-id="Belarus1.by" tvg-logo="https://i.imgur.com/sUD9t5j.png" group-title="RU • 01 Основные",Belarus-1 (SD)
-ERREICHBAR: #EXTINF:-1 tvg-id="Belarus4.by" tvg-logo="https://i.imgur.com/XNkQrMr.png" group-title="RU • 01 Основные",Belarus-4
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="Belarus4.by" tvg-logo="https://i.imgur.com/XNkQrMr.png" group-title="RU • 01 Основные",Belarus-4
 ERREICHBAR: #EXTINF:-1 tvg-id="Belgorod24.ru" tvg-logo="https://i.imgur.com/EEirvyx.png" group-title="RU • 01 Основные",Belgorod 24
 ERREICHBAR: #EXTINF:-1 tvg-id="Channel10.ru" tvg-logo="https://i.imgur.com/k8JjFDw.png" group-title="RU • 01 Основные",Channel 10
 ERREICHBAR: #EXTINF:-1 tvg-id="Channel12.ru" tvg-logo="https://i.imgur.com/OA9hm6e.png" group-title="RU • 01 Основные",Channel 12
@@ -552,17 +552,17 @@ NACHPRUEFUNG: #EXTINF:-1 tvg-id="TV3.ru" tvg-logo="https://i.imgur.com/JLAvq8O.p
 ERREICHBAR: #EXTINF:-1 tvg-id="TvoeTV.ru" tvg-logo="https://i.imgur.com/kKAM7dP.png" group-title="RU • 02 Развлечения",Tvoe TV
 ERREICHBAR: #EXTINF:-1 tvg-id="U.ru" tvg-logo="https://i.imgur.com/KDZvt0Q.png" group-title="RU • 02 Развлечения",U
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="VoprosyiOtvety.ru" tvg-logo="https://i.imgur.com/yjETxk1.png" group-title="RU • 02 Развлечения",Voprosy i Otvety
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 02 Развлечения" tvg-id="viasat-nature" tvg-logo="https://ngrch.github.io/iptv/logos/viju_nature.png", Viju Nature
+ERREICHBAR: #EXTINF:-1 group-title="RU • 02 Развлечения" tvg-id="viasat-nature" tvg-logo="https://ngrch.github.io/iptv/logos/viju_nature.png", Viju Nature
 ERREICHBAR: #EXTINF:-1 group-title="RU • 02 Развлечения" tvg-id="viasat-nature" tvg-logo="https://ngrch.github.io/iptv/logos/viju_nature.png", Viju Nature (2)
 ERREICHBAR: #EXTINF:-1 group-title="RU • 02 Развлечения" tvg-id="che" tvg-logo="https://ngrch.github.io/iptv/logos/che.png", Че
 ERREICHBAR: #EXTINF:-1 group-title="RU • 02 Развлечения" tvg-id="super" tvg-logo="https://ngrch.github.io/iptv/logos/subbota.png", Суббота
 ERREICHBAR: #EXTINF:-1 group-title="RU • 02 Развлечения" tvg-id="tnt4" tvg-logo="https://ngrch.github.io/iptv/logos/tnt4.png", ТНТ4
 ERREICHBAR: #EXTINF:-1 group-title="RU • 02 Развлечения" tvg-id="tnt4" tvg-logo="https://ngrch.github.io/iptv/logos/tnt4.png", ТНТ4 (2)
 ERREICHBAR: #EXTINF:-1 group-title="RU • 02 Развлечения" tvg-id="sts-love" tvg-logo="https://ngrch.github.io/iptv/logos/sts_love.png", СТС Love
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 02 Развлечения" tvg-id="sts-love" tvg-logo="https://ngrch.github.io/iptv/logos/sts_love.png", СТС Love (2)
+ERREICHBAR: #EXTINF:-1 group-title="RU • 02 Развлечения" tvg-id="sts-love" tvg-logo="https://ngrch.github.io/iptv/logos/sts_love.png", СТС Love (2)
 ERREICHBAR: #EXTINF:-1 group-title="RU • 02 Развлечения" tvg-id="yu" tvg-logo="https://ngrch.github.io/iptv/logos/you.png", Ю
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 02 Развлечения" tvg-id="yu" tvg-logo="https://ngrch.github.io/iptv/logos/you.png", Ю (2)
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 02 Развлечения" tvg-id="yu" tvg-logo="https://ngrch.github.io/iptv/logos/you.png", Ю (4)
+ERREICHBAR: #EXTINF:-1 group-title="RU • 02 Развлечения" tvg-id="yu" tvg-logo="https://ngrch.github.io/iptv/logos/you.png", Ю (4)
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 02 Развлечения" tvg-id="nst" tvg-logo="https://ngrch.github.io/iptv/logos/nst.png", НСТ
 ERREICHBAR: #EXTINF:-1 group-title="RU • 02 Развлечения" tvg-id="doverie", Москва Доверие
 ERREICHBAR: #EXTINF:-1 group-title="RU • 02 Развлечения" tvg-id="sts-love-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/sts_love.png", СТС Love +2
@@ -801,7 +801,7 @@ NACHPRUEFUNG: #EXTINF:-1 tvg-id="RussianExtreme.ru" tvg-logo="https://i.imgur.co
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="SetantaSports1Eurasia.ie" tvg-logo="https://i.imgur.com/zlJK7ca.png" group-title="RU • 05 Спорт",Setanta Sports 1 Eurasia
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="SetantaSports2Eurasia.ie" tvg-logo="https://i.imgur.com/ouHunnK.png" group-title="RU • 05 Спорт",Setanta Sports 2 Eurasia
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="Sport1Baltic.ua" tvg-logo="https://i.imgur.com/aBY7QK4.png" group-title="RU • 05 Спорт",Sport 1 Baltic
-NACHPRUEFUNG: #EXTINF:-1 tvg-id="Sportivnyy.ru" tvg-logo="https://i.imgur.com/ujS6mMo.png" group-title="RU • 05 Спорт",Sportivnyy
+ERREICHBAR: #EXTINF:-1 tvg-id="Sportivnyy.ru" tvg-logo="https://i.imgur.com/ujS6mMo.png" group-title="RU • 05 Спорт",Sportivnyy
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="StartTriumf.ru" tvg-logo="https://i.imgur.com/L9jTieL.png" group-title="RU • 05 Спорт",Start Triumf
 ERREICHBAR: #EXTINF:-1 tvg-id="TraceSportStars.fr" tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="RU • 05 Спорт",Trace Sport Stars (Russia)
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="UDAR.ru" tvg-logo="https://mt.media/upload/iblock/2b3/2b3cf99141bf7f99cda377eec62ec084.png" group-title="RU • 05 Спорт",UDAR
@@ -824,7 +824,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 05 Спорт", Setanta Sports 2
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 05 Спорт", Старт
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 05 Спорт", Старт Баскет
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 05 Спорт", Старт Триумф
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 05 Спорт", Спорт
+ERREICHBAR: #EXTINF:-1 group-title="RU • 05 Спорт", Спорт
 ERREICHBAR: #EXTINF:-1 group-title="RU • 05 Спорт", Viju+ Sport
 ERREICHBAR: #EXTINF:-1 group-title="RU • 05 Спорт", MMA (2)
 ERREICHBAR: #EXTINF:-1 group-title="RU • 05 Спорт", КХЛ KHL 
@@ -905,7 +905,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 06 Детские", Gulli Girl
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 06 Детские", Gulli Girl (2)
 ERREICHBAR: #EXTINF:-1 group-title="RU • 06 Детские", Капитан Фантастика
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 06 Детские", Плюс минус 16
-NACHPRUEFUNG: #EXTINF:-1 tvg-id="100NEWS.ua" tvg-logo="https://i.imgur.com/bSXKdK5.png" group-title="RU • 07 Новости",100% NEWS
+ERREICHBAR: #EXTINF:-1 tvg-id="100NEWS.ua" tvg-logo="https://i.imgur.com/bSXKdK5.png" group-title="RU • 07 Новости",100% NEWS
 ERREICHBAR: #EXTINF:-1 tvg-id="360News.ru" tvg-logo="https://i.imgur.com/YXDeX8q.png" group-title="RU • 07 Новости",360° News
 ERREICHBAR: #EXTINF:-1 tvg-id="Astrahan24.ru" tvg-logo="https://i.imgur.com/9WcnjQN.png" group-title="RU • 07 Новости",Astrahan 24
 ERREICHBAR: #EXTINF:-1 tvg-id="Belarus24.by" tvg-logo="https://i.imgur.com/BP7tY6F.png" group-title="RU • 07 Новости",Belarus-24 (HD)
@@ -924,7 +924,7 @@ ERREICHBAR: #EXTINF:-1 tvg-id="KrikTV.ru" tvg-logo="https://i.imgur.com/rtuChZR.
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="Legendarnyy24.ru" tvg-logo="https://i.imgur.com/z9t6x8B.png" group-title="RU • 07 Новости",Legendarnyy 24
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="Millet.ru" tvg-logo="https://i.imgur.com/hUjLRLy.png" group-title="RU • 07 Новости",Millet
 ERREICHBAR: #EXTINF:-1 tvg-id="Mir24.ru" tvg-logo="https://i.imgur.com/dj9c8Yd.png" group-title="RU • 07 Новости",Mir 24
-NACHPRUEFUNG: #EXTINF:-1 tvg-id="ObshchestvennoeNezavisimoeTelevidenie.ua" tvg-logo="https://i.imgur.com/jFP50g2.png" group-title="RU • 07 Новости",Obshchestvennoe Nezavisimoe Televidenie
+ERREICHBAR: #EXTINF:-1 tvg-id="ObshchestvennoeNezavisimoeTelevidenie.ua" tvg-logo="https://i.imgur.com/jFP50g2.png" group-title="RU • 07 Новости",Obshchestvennoe Nezavisimoe Televidenie
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="OstWest.de" tvg-logo="https://i.imgur.com/nSQWo49.png" group-title="RU • 07 Новости",Ost West
 ERREICHBAR: #EXTINF:-1 tvg-id="PerviyInformationniy.by" tvg-logo="https://i.imgur.com/eIiXRAI.png" group-title="RU • 07 Новости",Perviy Informationniy
 ERREICHBAR: #EXTINF:-1 tvg-id="PervyyRespublikanskiy.ru" tvg-logo="https://i.imgur.com/ti4OMBv.png" group-title="RU • 07 Новости",Pervyy Respublikanskiy
@@ -997,7 +997,7 @@ NACHPRUEFUNG: #EXTINF:-1 tvg-id="RadioShanson.ru" tvg-logo="https://i.imgur.com/
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="RussianMusicBox.ru" tvg-logo="https://i.imgur.com/ZkJ3Rh9.png" group-title="RU • 08 Музыка",Russian MusicBox
 ERREICHBAR: #EXTINF:-1 tvg-id="ShansonTV.ru" tvg-logo="https://i.imgur.com/Fk4sd8t.png" group-title="RU • 08 Музыка",Shanson TV
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="SONGTVRussia.ru" tvg-logo="https://i.imgur.com/nM7LbmV.png" group-title="RU • 08 Музыка",SONGTV Russia
-NACHPRUEFUNG: #EXTINF:-1 tvg-id="StranaFM.ru" tvg-logo="https://i.imgur.com/WsPlKJJ.png" group-title="RU • 08 Музыка",Strana FM
+ERREICHBAR: #EXTINF:-1 tvg-id="StranaFM.ru" tvg-logo="https://i.imgur.com/WsPlKJJ.png" group-title="RU • 08 Музыка",Strana FM
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="VIVARussia.ru" tvg-logo="https://i.imgur.com/OFhQQCD.png" group-title="RU • 08 Музыка",VIVA Russia
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="Zhara.ru" tvg-logo="https://i.imgur.com/41K9Y2s.png" group-title="RU • 08 Музыка",Zhara
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="ZharaKidsTV.ru" tvg-logo="https://i.imgur.com/OkPqFNY.png" group-title="RU • 08 Музыка",Zhara Kids TV
@@ -1138,7 +1138,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Мир 
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Известия Приосколья | Белгородская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", РТВ | Раменск
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", 10 канал | Новокузнецк
-ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", 10 канал (2) | Новокузнецк
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", 10 канал (2) | Новокузнецк
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", 12 канал | Омск
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", 12 канал (2) | Омск
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", 12 канал (3) | Омск
@@ -1174,7 +1174,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Аис�
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Аист (2) | Иркутская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", НТС | Иркутская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Актис | Иркутская область
-ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ТСТ | Иркутская область
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", ТСТ | Иркутская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ТСТ (2) | Иркутская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", АОТВ | Амурская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Город 24 | Амурская область
@@ -1227,7 +1227,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", РГВ�
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", РГВК (2) | Дагестан
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Среда | Дагестан
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Девятка | Киров
-ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Девятка (2) | Киров
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Девятка (2) | Киров
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Первый городской | Киров
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Дон 24 | Ростов-на-Дону
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Дон 24 (2) | Ростов-на-Дону
@@ -1311,10 +1311,10 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Р40 | 
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Первый областной | Орловская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Истоки | Орловская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Про жизнь | Кемеровская область
-ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Про жизнь (2) | Кемеровская область
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Про жизнь (2) | Кемеровская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Кузбасс Первый | Кемеровская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ЗРТК | Забайкальский край
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", ЗРТК (2) | Забайкальский край
+ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ЗРТК (2) | Забайкальский край
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Регион 29 | Архангельск
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Русский Север | Вологодская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", 12 канал | Вологодская область
@@ -1352,7 +1352,7 @@ NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Ме�
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Новое время | ХМАО-Югра
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Юганск | ХМАО-Югра
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Тивиком | Бурятия
-ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Тивиком (2) | Бурятия
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Тивиком (2) | Бурятия
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", АТВ | Бурятия
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Аригус | Бурятия
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Буряад | Бурятия
@@ -1381,7 +1381,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ТНВ 
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Татарстан 24
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", TMTV | Татарстан
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ЮТВ | Чувашия
-ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ЮТВ (2) | Чувашия
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", ЮТВ (2) | Чувашия
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Чаваш ЕН | Чувашия
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Юрган | Коми
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Ямал 1 | Ямало-Ненецкий АО
@@ -1403,7 +1403,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Гро�
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ОшТВ | Кыргызстан
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Солнечный | Узбекистан
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Аист | Орехово-Зуево
-ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Кварц | Подольск
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Кварц | Подольск
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Авто", Авто Плюс
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Авто", Авто 24
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Авто", Авто 24 (2)
@@ -1446,7 +1446,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Catcast", Кин�
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Catcast", Детское кино
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Кинозалы Catcast", TVBoom
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Catcast", Андийцы
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Кинозалы Catcast", HGTN
+ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Catcast", HGTN
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Disney XD
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", JTX
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", FoxKids
