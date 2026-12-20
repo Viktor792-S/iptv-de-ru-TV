@@ -1,6 +1,6 @@
 Geprueft: 1703
-Erreichbar: 1111
-Nicht erreichbar: 592
+Erreichbar: 1118
+Nicht erreichbar: 585
 Sender in IBO Playlist: 1703
 Automatisch entfernte Sender: 0
 
@@ -1031,7 +1031,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 09 Документальные", RT�
 ERREICHBAR: #EXTINF:-0 group-title="RU • 09 Документальные", Следствие вели...
 ERREICHBAR: #EXTINF:-1 group-title="RU • 09 Документальные", Неизвестная Россия
 ERREICHBAR: #EXTINF:-1 group-title="RU • 09 Документальные", Неизвестная Россия (2)
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 09 Документальные", Конгресс
+ERREICHBAR: #EXTINF:-1 group-title="RU • 09 Документальные", Конгресс
 ERREICHBAR: #EXTINF:-1 group-title="RU • 09 Документальные", Конгресс (2)
 ERREICHBAR: #EXTINF:-1 group-title="RU • 09 Документальные", Аква
 ERREICHBAR: #EXTINF:-1 group-title="RU • 09 Документальные", ПРНК
@@ -1138,7 +1138,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Мир 
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Известия Приосколья | Белгородская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", РТВ | Раменск
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", 10 канал | Новокузнецк
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", 10 канал (2) | Новокузнецк
+ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", 10 канал (2) | Новокузнецк
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", 12 канал | Омск
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", 12 канал (2) | Омск
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", 12 канал (3) | Омск
@@ -1174,7 +1174,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Аис�
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Аист (2) | Иркутская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", НТС | Иркутская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Актис | Иркутская область
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", ТСТ | Иркутская область
+ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ТСТ | Иркутская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ТСТ (2) | Иркутская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", АОТВ | Амурская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Город 24 | Амурская область
@@ -1227,7 +1227,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", РГВ�
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", РГВК (2) | Дагестан
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Среда | Дагестан
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Девятка | Киров
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Девятка (2) | Киров
+ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Девятка (2) | Киров
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Первый городской | Киров
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Дон 24 | Ростов-на-Дону
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Дон 24 (2) | Ростов-на-Дону
@@ -1303,7 +1303,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Тве�
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Тверской проспект (2) | Тверская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Первый Тульский | Тульская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Первый Тульский (2) | Тульская область
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Первый Псковский | Псковская область
+ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Первый Псковский | Псковская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ЯПервый | Ярославская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Городской телеканал | Ярославская область
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Городской телеканал (2) | Ярославская область
@@ -1311,7 +1311,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Р40 | 
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Первый областной | Орловская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Истоки | Орловская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Про жизнь | Кемеровская область
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Про жизнь (2) | Кемеровская область
+ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Про жизнь (2) | Кемеровская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Кузбасс Первый | Кемеровская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ЗРТК | Забайкальский край
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ЗРТК (2) | Забайкальский край
@@ -1352,7 +1352,7 @@ NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Ме�
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Новое время | ХМАО-Югра
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Юганск | ХМАО-Югра
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Тивиком | Бурятия
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Тивиком (2) | Бурятия
+ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Тивиком (2) | Бурятия
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", АТВ | Бурятия
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Аригус | Бурятия
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Буряад | Бурятия
@@ -1381,7 +1381,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ТНВ 
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Татарстан 24
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", TMTV | Татарстан
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ЮТВ | Чувашия
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", ЮТВ (2) | Чувашия
+ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ЮТВ (2) | Чувашия
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Чаваш ЕН | Чувашия
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Юрган | Коми
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Ямал 1 | Ямало-Ненецкий АО
@@ -1402,7 +1402,7 @@ NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", QazSp
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Грозный | Чеченская республика
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ОшТВ | Кыргызстан
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Солнечный | Узбекистан
-ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Аист | Орехово-Зуево
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Аист | Орехово-Зуево
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Кварц | Подольск
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Авто", Авто Плюс
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Авто", Авто 24
