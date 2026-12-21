@@ -1,6 +1,6 @@
 Geprueft: 1703
-Erreichbar: 1118
-Nicht erreichbar: 585
+Erreichbar: 1108
+Nicht erreichbar: 595
 Sender in IBO Playlist: 1703
 Automatisch entfernte Sender: 0
 
@@ -26,7 +26,7 @@ NACHPRUEFUNG: #EXTINF:-1 tvg-id="BadenTVSud.de" tvg-logo="https://badentvsued.s3
 ERREICHBAR: #EXTINF:-1 tvg-id="emsTVLingen.de" tvg-logo="https://i.imgur.com/Yo1GMku.png" group-title="DE • 01 Hauptsender",ems TV Lingen
 ERREICHBAR: #EXTINF:-1 tvg-id="ErzTVStollberg.de" tvg-logo="https://i.imgur.com/6FHl9B1.png" group-title="DE • 01 Hauptsender",Erz-TV Stollberg
 ERREICHBAR: #EXTINF:-1 tvg-id="Filstalwelle.de" tvg-logo="https://i.imgur.com/19iKLvf.png" group-title="DE • 01 Hauptsender",Filstalwelle
-ERREICHBAR: #EXTINF:-1 tvg-id="FrankenFernsehen.de" tvg-logo="https://i.imgur.com/3pGGLLD.png" group-title="DE • 01 Hauptsender",Franken Fernsehen
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="FrankenFernsehen.de" tvg-logo="https://i.imgur.com/3pGGLLD.png" group-title="DE • 01 Hauptsender",Franken Fernsehen
 ERREICHBAR: #EXTINF:-1 tvg-id="FS1Salzburg.at" tvg-logo="https://i.imgur.com/74gMaPK.png" group-title="DE • 01 Hauptsender",FS1 Salzburg
 ERREICHBAR: #EXTINF:-1 tvg-id="hrfernsehen.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HR-Fernsehen_Logo_2023.svg/960px-HR-Fernsehen_Logo_2023.svg.png" group-title="DE • 01 Hauptsender",hr-fernsehen (HD)
 ERREICHBAR: #EXTINF:-1 tvg-id="hrfernsehen.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HR-Fernsehen_Logo_2023.svg/960px-HR-Fernsehen_Logo_2023.svg.png" group-title="DE • 01 Hauptsender",hr-fernsehen (SD)
@@ -38,7 +38,7 @@ ERREICHBAR: #EXTINF:-1 tvg-id="MDF1.de" tvg-logo="https://i.imgur.com/IFGXK6u.pn
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="MDRFernsehen.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/960px-MDR_Logo_2017.svg.png" group-title="DE • 01 Hauptsender",MDR Fernsehen (Sachsen Anhalt)
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="MDRFernsehen.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/960px-MDR_Logo_2017.svg.png" group-title="DE • 01 Hauptsender",MDR Fernsehen (Sachsen)
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="MDRFernsehen.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/960px-MDR_Logo_2017.svg.png" group-title="DE • 01 Hauptsender",MDR Fernsehen (Thuringen)
-ERREICHBAR: #EXTINF:-1 tvg-id="MunchenTV.de" tvg-logo="https://i.imgur.com/lt7xNWW.png" group-title="DE • 01 Hauptsender",Munchen TV
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="MunchenTV.de" tvg-logo="https://i.imgur.com/lt7xNWW.png" group-title="DE • 01 Hauptsender",Munchen TV
 ERREICHBAR: #EXTINF:-1 tvg-id="NDRFernsehen.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/960px-Logo_NDR_Fernsehen_2017.svg.png" group-title="DE • 01 Hauptsender",NDR Fernsehen (Hamburg)
 ERREICHBAR: #EXTINF:-1 tvg-id="NDRFernsehen.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/960px-Logo_NDR_Fernsehen_2017.svg.png" group-title="DE • 01 Hauptsender",NDR Fernsehen (Mecklenburg Vorpommern)
 ERREICHBAR: #EXTINF:-1 tvg-id="NDRFernsehen.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/960px-Logo_NDR_Fernsehen_2017.svg.png" group-title="DE • 01 Hauptsender",NDR Fernsehen (Niedersachsen)
@@ -50,7 +50,7 @@ ERREICHBAR: #EXTINF:-1 tvg-id="NiederbayernTVLandshut.de" tvg-logo="https://i.im
 ERREICHBAR: #EXTINF:-1 tvg-id="NiederbayernTVPassau.de" tvg-logo="https://i.imgur.com/0wnFhNi.png" group-title="DE • 01 Hauptsender",Niederbayern TV Passau
 ERREICHBAR: #EXTINF:-1 tvg-id="noa4Hamburg.de" tvg-logo="https://i.imgur.com/7A2LRKI.png" group-title="DE • 01 Hauptsender",noa4 Hamburg
 ERREICHBAR: #EXTINF:-1 tvg-id="noa4Norderstedt.de" tvg-logo="https://i.imgur.com/941nrGb.png" group-title="DE • 01 Hauptsender",noa4 Norderstedt
-ERREICHBAR: #EXTINF:-1 tvg-id="OberpfalzTV.de" tvg-logo="https://i.imgur.com/ISI5KDd.png" group-title="DE • 01 Hauptsender",Oberpfalz TV
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="OberpfalzTV.de" tvg-logo="https://i.imgur.com/ISI5KDd.png" group-title="DE • 01 Hauptsender",Oberpfalz TV
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="OFTVOffenbach.de" tvg-logo="https://i.imgur.com/WAcxCJr.png" group-title="DE • 01 Hauptsender",OF-TV Offenbach
 ERREICHBAR: #EXTINF:-1 tvg-id="OKDessau.de" tvg-logo="https://i.imgur.com/nx4Wc8l.png" group-title="DE • 01 Hauptsender",OK Dessau
 ERREICHBAR: #EXTINF:-1 tvg-id="OKFlensburg.de" tvg-logo="https://i.imgur.com/NPbfgQC.png" group-title="DE • 01 Hauptsender",OK Flensburg
@@ -78,7 +78,7 @@ NACHPRUEFUNG: #EXTINF:-1 tvg-id="RFO.de" tvg-logo="https://i.imgur.com/902BHGL.p
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="SRF.de" tvg-logo="https://i.imgur.com/92XNBmr.png" group-title="DE • 01 Hauptsender",SRF
 ERREICHBAR: #EXTINF:-1 tvg-id="SteiermarkTV.at" tvg-logo="https://i.imgur.com/AJrUPze.png" group-title="DE • 01 Hauptsender",Steiermark TV
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="StimmungsgartenTV.at" tvg-logo="" group-title="DE • 01 Hauptsender",Stimmungsgarten TV
-ERREICHBAR: #EXTINF:-1 tvg-id="TVOberfranken.de" tvg-logo="https://i.imgur.com/tjD9fX2.png" group-title="DE • 01 Hauptsender",TV Oberfranken
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="TVOberfranken.de" tvg-logo="https://i.imgur.com/tjD9fX2.png" group-title="DE • 01 Hauptsender",TV Oberfranken
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="TVRheintal.ch" tvg-logo="https://i.imgur.com/8PY1o81.jpg" group-title="DE • 01 Hauptsender",TV Rheintal
 ERREICHBAR: #EXTINF:-1 tvg-id="WDRFernsehen.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="DE • 01 Hauptsender",WDR Fernsehen (Aachen)
 ERREICHBAR: #EXTINF:-1 tvg-id="WDRFernsehen.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="DE • 01 Hauptsender",WDR Fernsehen (Bielefeld)
@@ -339,9 +339,9 @@ NACHPRUEFUNG: #EXTINF:-1 tvg-id="TideTV.de" tvg-logo="https://raw.githubusercont
 ERREICHBAR: #EXTINF:-1 tvg-id="TirolTV.at" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/TIROL_TV_Logo_2019.png/960px-TIROL_TV_Logo_2019.png" group-title="DE • 12 Sonstige",Tirol TV
 ERREICHBAR: #EXTINF:-1 tvg-id="TV1Oberosterreich.at" tvg-logo="https://i.imgur.com/KbMkEIn.png" group-title="DE • 12 Sonstige",TV 1 Oberosterreich
 ERREICHBAR: #EXTINF:-1 tvg-id="TVIngolstadt.de" tvg-logo="https://i.imgur.com/Ymh11VV.png" group-title="DE • 12 Sonstige",TV Ingolstadt
-ERREICHBAR: #EXTINF:-1 tvg-id="TVMainfranken.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/tvmainfranken.png" group-title="DE • 12 Sonstige",TV Mainfranken
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="TVMainfranken.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/tvmainfranken.png" group-title="DE • 12 Sonstige",TV Mainfranken
 ERREICHBAR: #EXTINF:-1 tvg-id="TV38SudostNiedersachen.de" tvg-logo="https://i.imgur.com/ob9JJPU.png" group-title="DE • 12 Sonstige",TV38 Sudost-Niedersachen
-ERREICHBAR: #EXTINF:-1 tvg-id="TVA.de" tvg-logo="https://i.imgur.com/Gg6d4Jb.png" group-title="DE • 12 Sonstige",TVA
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="TVA.de" tvg-logo="https://i.imgur.com/Gg6d4Jb.png" group-title="DE • 12 Sonstige",TVA
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="Unserding.de" tvg-logo="https://i.imgur.com/4j4MZTT.png" group-title="DE • 12 Sonstige",Unserding
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="UpperaBalkan.at" tvg-logo="https://i.imgur.com/eqcmi5G.png" group-title="DE • 12 Sonstige",Uppera Balkan
 ERREICHBAR: #EXTINF:-1 tvg-id="W24.at" tvg-logo="https://i.imgur.com/FpVNrxk.png" group-title="DE • 12 Sonstige",W24
@@ -473,7 +473,7 @@ ERREICHBAR: #EXTINF:-1 tvg-id="NTM.ru" tvg-logo="https://i.imgur.com/AH50pGT.png
 ERREICHBAR: #EXTINF:-1 tvg-id="NTS.ru" tvg-logo="https://i.imgur.com/skkDR7q.png" group-title="RU • 01 Основные",NTS
 ERREICHBAR: #EXTINF:-1 tvg-id="NTVVitrina.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/NTV_logo_2003.svg/1280px-NTV_logo_2003.svg.png" group-title="RU • 01 Основные",NTV Vitrina
 ERREICHBAR: #EXTINF:-1 tvg-id="OsetiyaIryston.ru" tvg-logo="https://i.imgur.com/N0Zn4zU.png" group-title="RU • 01 Основные",Osetiya-Iryston
-ERREICHBAR: #EXTINF:-1 tvg-id="OSN.ru" tvg-logo="https://www.osnmedia.ru/wp-content/uploads/2024/11/osn-logo-header.png" group-title="RU • 01 Основные",OSN
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="OSN.ru" tvg-logo="https://www.osnmedia.ru/wp-content/uploads/2024/11/osn-logo-header.png" group-title="RU • 01 Основные",OSN
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="OTR.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/OTR_2025_logo.svg" group-title="RU • 01 Основные",OTR
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="PerviyKrymskiy.ru" tvg-logo="https://i.imgur.com/i6hg7QG.png" group-title="RU • 01 Основные",Perviy Krymskiy
 ERREICHBAR: #EXTINF:-1 tvg-id="Radio1.ru" tvg-logo="https://radiopotok.ru/f/station/512/1812.png" group-title="RU • 01 Основные",Radio 1
@@ -936,7 +936,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 07 Новости" tvg-id="mir-24" tv
 ERREICHBAR: #EXTINF:-1 group-title="RU • 07 Новости", РБК
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 07 Новости", РБК (2)
 ERREICHBAR: #EXTINF:-1 group-title="RU • 07 Новости", РБК (3)
-ERREICHBAR: #EXTINF:-1 group-title="RU • 07 Новости", ОСН
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 07 Новости", ОСН
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 07 Новости", ЛДПР ТВ
 ERREICHBAR: #EXTINF:-1 group-title="RU • 07 Новости", ТАСС
 ERREICHBAR: #EXTINF:-1 group-title="RU • 07 Новости", CNN
@@ -1174,7 +1174,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Аис�
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Аист (2) | Иркутская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", НТС | Иркутская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Актис | Иркутская область
-ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ТСТ | Иркутская область
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", ТСТ | Иркутская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ТСТ (2) | Иркутская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", АОТВ | Амурская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Город 24 | Амурская область
@@ -1303,7 +1303,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Тве�
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Тверской проспект (2) | Тверская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Первый Тульский | Тульская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Первый Тульский (2) | Тульская область
-ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Первый Псковский | Псковская область
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Первый Псковский | Псковская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ЯПервый | Ярославская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Городской телеканал | Ярославская область
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Городской телеканал (2) | Ярославская область
@@ -1352,7 +1352,7 @@ NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Ме�
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Новое время | ХМАО-Югра
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Юганск | ХМАО-Югра
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Тивиком | Бурятия
-ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Тивиком (2) | Бурятия
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Тивиком (2) | Бурятия
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", АТВ | Бурятия
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Аригус | Бурятия
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Буряад | Бурятия
@@ -1402,7 +1402,7 @@ NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", QazSp
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Грозный | Чеченская республика
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ОшТВ | Кыргызстан
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Солнечный | Узбекистан
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Аист | Орехово-Зуево
+ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Аист | Орехово-Зуево
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Кварц | Подольск
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Авто", Авто Плюс
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Авто", Авто 24
