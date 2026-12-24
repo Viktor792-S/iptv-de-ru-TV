@@ -593,6 +593,8 @@ http://stream.mcquack.net/117/index.m3u8
 http://stream.mcquack.net/151/index.m3u8
 #EXTINF:-1 group-title="RU • 03 Фильмы", НТВ Сериал (2)
 http://stream.mcquack.net/301/index.m3u8
+#EXTINF:-1 group-title="RU • 03 Фильмы", TV12
+http://185.221.213.254:8080/Mafia2/index.m3u8
 #EXTINF:-1 group-title="RU • 03 Фильмы", KinoLiving
 http://stream.mcquack.net/445/index.m3u8
 #EXTINF:-1 group-title="RU • 03 Фильмы" tvg-id="viasat-history" tvg-logo="https://ngrch.github.io/iptv/logos/viju_history.png", Viju History (2)
@@ -603,8 +605,6 @@ http://178.124.179.122/HistoryHD/index.m3u8
 http://176.118.197.101/Retro/index.m3u8
 #EXTINF:-1 tvg-id="A2.ru" tvg-logo="https://i.imgur.com/NqHla2V.png" group-title="RU • 04 Сериалы",A2
 http://31.148.48.15/A2/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenTeleNovella.ru" tvg-logo="https://i.imgur.com/mT5liTh.png" group-title="RU • 04 Сериалы",City Eden TeleNovella
-https://cityeden.catcast.tv/content/46209/index.m3u8
 #EXTINF:-1 tvg-id="MirSeriala.ru" tvg-logo="https://i.imgur.com/uzj7wVp.png" group-title="RU • 04 Сериалы",Mir Seriala
 http://31.148.48.15/Mir_Seriala/index.m3u8
 #EXTINF:-1 tvg-id="NTVSeries.ru" tvg-logo="https://i.imgur.com/QdVa8tl.png" group-title="RU • 04 Сериалы",NTV Series
@@ -655,8 +655,6 @@ http://stream.mcquack.net/234/index.m3u8
 http://stream.mcquack.net/235/index.m3u8
 #EXTINF:-1 tvg-id="Sport1Baltic.ua" tvg-logo="https://i.imgur.com/aBY7QK4.png" group-title="RU • 05 Спорт",Sport 1 Baltic
 http://stream.mcquack.net/461/index.m3u8
-#EXTINF:-1 tvg-id="Sportivnyy.ru" tvg-logo="https://i.imgur.com/ujS6mMo.png" group-title="RU • 05 Спорт",Sportivnyy
-https://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 tvg-id="StartTriumf.ru" tvg-logo="https://i.imgur.com/L9jTieL.png" group-title="RU • 05 Спорт",Start Triumf
 https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd/33_85479982/1080p/8666c3e935faf6ef47ffd601e8e48868/4821408969.m3u8
 #EXTINF:-1 tvg-id="UDAR.ru" tvg-logo="https://mt.media/upload/iblock/2b3/2b3cf99141bf7f99cda377eec62ec084.png" group-title="RU • 05 Спорт",UDAR
@@ -683,8 +681,6 @@ https://bl.webcaster.pro/media/playlist/api_free_fd14ed34164a52d1090e4cb9db93683
 https://bl.webcaster.pro/media/playlist/free_621d169e5c631c638136df3cb136c5c9/33_68881676/480p/b32eaae5fbf1d2b8211543566a1d9a78/4914392769.m3u8
 #EXTINF:-1 group-title="RU • 05 Спорт", Старт Триумф
 https://bl.webcaster.pro/media/playlist/free_672d700f2f9510be660253786e4406fe_hd/33_85479982/480p/4eaec8986e2012fb936478856fbf3b4b/4818731006.m3u8
-#EXTINF:-1 group-title="RU • 05 Спорт", Спорт
-http://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 tvg-id="Ani.ru" tvg-logo="https://i.imgur.com/i2AP0hp.png" group-title="RU • 06 Детские",Ani
 http://46.32.176.50/anitv/index.m3u8
 #EXTINF:-1 tvg-id="BabyTime.ru" tvg-logo="https://i.imgur.com/lW3WIBD.png" group-title="RU • 06 Детские",Baby Time
@@ -891,6 +887,8 @@ https://donmedia.bonus-tv.ru/cdn/donmedia/index.m3u8
 https://serv25.vintera.tv/liptime/liptime/playlist.m3u8
 #EXTINF:-1 group-title="RU • 10 Региональные", Новый век (2) | Тамбов
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Tambov/hls/1280x720@2500/playlist.m3u8
+#EXTINF:-1 group-title="RU • 10 Региональные", Первый Псковский | Псковская область
+https://live-3.otcnet.ru/pskov/index.m3u8
 #EXTINF:-1 group-title="RU • 10 Региональные", Городской телеканал (2) | Ярославская область
 https://gtk.tv/hls/gtyar.m3u8
 #EXTINF:-1 group-title="RU • 10 Региональные", Санкт-Петербург (2)
@@ -911,8 +909,6 @@ https://fs.uplink.kz/qazsport_hd/index.m3u8?token=onlinetv
 https://fl.biztv.media/stv_1080_bizstvvietfujeyrah/index.m3u8
 #EXTINF:-1 group-title="RU • 10 Региональные", Аист | Орехово-Зуево
 http://141.101.205.134:8080/hls/tvaist.m3u8
-#EXTINF:-1 group-title="RU • 10 Региональные", Кварц | Подольск
-http://109.94.1.3/25/index.m3u8
 #EXTINF:-1 group-title="RU • 11 Здоровье и фитнес", Доктор (2)
 http://stream.mcquack.net/80/index.m3u8
 #EXTINF:-1 group-title="RU • 11 Кинозалы", Шоу Бенни Хилла
@@ -961,20 +957,24 @@ https://lbgo.bozztv.com/07/ushba65/index.m3u8
 https://kb.catcast.tv/content/49702/index.m3u8
 #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Disney XD
 https://kinowalk.hopto.org/disneyxd_live
+#EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Legion
+https://kinowalk.hopto.org/legion-tv_live
 #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Киноужас
 https://kinowalk.hopto.org/kinouzhas_live
 #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Кассета
 https://kinowalk.hopto.org/kasseta_live
 #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", InMuNa
 https://kinowalk.hopto.org/inmuna_live
+#EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", VHS кино
+https://kinowalk.hopto.org/and7610_live
 #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Kinofon
 https://kinowalk.hopto.org/kinofon_live
 #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", MAX
 https://kinowalk.hopto.org/maximum_live
 #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", film4khdLIVE
 https://kinowalk.hopto.org/film4khdclub_live
-#EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Х-TV
-https://kinowalk.hopto.org/durkalive_live
+#EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Kira_freak
+https://kinowalk.hopto.org/kirafreak_live
 #EXTINF:-1 group-title="RU • 11 Кулинария", Кухня (2)
 http://31.210.208.171:8080/kuhnya/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="RU • 11 Кулинария", Food Network

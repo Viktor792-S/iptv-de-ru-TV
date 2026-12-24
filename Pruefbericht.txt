@@ -751,7 +751,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", Star Cinema
 ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", Киносезон
 ERREICHBAR: #EXTINF:-0 group-title="RU • 03 Фильмы", Пёс
 ERREICHBAR: #EXTINF:-0 group-title="RU • 03 Фильмы", Скорая помощь
-ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", TV12
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы", TV12
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы", KinoLiving
 ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы" tvg-id="viasat-history" tvg-logo="https://ngrch.github.io/iptv/logos/viju_history.png", Viju History
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы" tvg-id="viasat-history" tvg-logo="https://ngrch.github.io/iptv/logos/viju_history.png", Viju History (2)
@@ -764,7 +764,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", 365 дней (2)
 ERREICHBAR: #EXTINF:-1 tvg-id="5minuttishiny.ru" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/5minut_live.jpg" group-title="RU • 04 Сериалы",5 minut tishiny
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="A2.ru" tvg-logo="https://i.imgur.com/NqHla2V.png" group-title="RU • 04 Сериалы",A2
 ERREICHBAR: #EXTINF:-1 tvg-id="Balabol.ru" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/balabol_vse.jpg" group-title="RU • 04 Сериалы",Balabol
-NACHPRUEFUNG: #EXTINF:-1 tvg-id="CityEdenTeleNovella.ru" tvg-logo="https://i.imgur.com/mT5liTh.png" group-title="RU • 04 Сериалы",City Eden TeleNovella
+ERREICHBAR: #EXTINF:-1 tvg-id="CityEdenTeleNovella.ru" tvg-logo="https://i.imgur.com/mT5liTh.png" group-title="RU • 04 Сериалы",City Eden TeleNovella
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="MirSeriala.ru" tvg-logo="https://i.imgur.com/uzj7wVp.png" group-title="RU • 04 Сериалы",Mir Seriala
 ERREICHBAR: #EXTINF:-1 tvg-id="Nevskiy.ru" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/nevski_llive.jpg" group-title="RU • 04 Сериалы",Nevskiy
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="NTVSeries.ru" tvg-logo="https://i.imgur.com/QdVa8tl.png" group-title="RU • 04 Сериалы",NTV Series
@@ -801,7 +801,7 @@ NACHPRUEFUNG: #EXTINF:-1 tvg-id="RussianExtreme.ru" tvg-logo="https://i.imgur.co
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="SetantaSports1Eurasia.ie" tvg-logo="https://i.imgur.com/zlJK7ca.png" group-title="RU • 05 Спорт",Setanta Sports 1 Eurasia
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="SetantaSports2Eurasia.ie" tvg-logo="https://i.imgur.com/ouHunnK.png" group-title="RU • 05 Спорт",Setanta Sports 2 Eurasia
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="Sport1Baltic.ua" tvg-logo="https://i.imgur.com/aBY7QK4.png" group-title="RU • 05 Спорт",Sport 1 Baltic
-NACHPRUEFUNG: #EXTINF:-1 tvg-id="Sportivnyy.ru" tvg-logo="https://i.imgur.com/ujS6mMo.png" group-title="RU • 05 Спорт",Sportivnyy
+ERREICHBAR: #EXTINF:-1 tvg-id="Sportivnyy.ru" tvg-logo="https://i.imgur.com/ujS6mMo.png" group-title="RU • 05 Спорт",Sportivnyy
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="StartTriumf.ru" tvg-logo="https://i.imgur.com/L9jTieL.png" group-title="RU • 05 Спорт",Start Triumf
 ERREICHBAR: #EXTINF:-1 tvg-id="TraceSportStars.fr" tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="RU • 05 Спорт",Trace Sport Stars (Russia)
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="UDAR.ru" tvg-logo="https://mt.media/upload/iblock/2b3/2b3cf99141bf7f99cda377eec62ec084.png" group-title="RU • 05 Спорт",UDAR
@@ -824,7 +824,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 05 Спорт", Setanta Sports 2
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 05 Спорт", Старт
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 05 Спорт", Старт Баскет
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 05 Спорт", Старт Триумф
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 05 Спорт", Спорт
+ERREICHBAR: #EXTINF:-1 group-title="RU • 05 Спорт", Спорт
 ERREICHBAR: #EXTINF:-1 group-title="RU • 05 Спорт", Viju+ Sport
 ERREICHBAR: #EXTINF:-1 group-title="RU • 05 Спорт", MMA (2)
 ERREICHBAR: #EXTINF:-1 group-title="RU • 05 Спорт", КХЛ KHL 
@@ -1303,7 +1303,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Тве�
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Тверской проспект (2) | Тверская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Первый Тульский | Тульская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Первый Тульский (2) | Тульская область
-ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Первый Псковский | Псковская область
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Первый Псковский | Псковская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ЯПервый | Ярославская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Городской телеканал | Ярославская область
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Городской телеканал (2) | Ярославская область
@@ -1403,7 +1403,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Гро�
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ОшТВ | Кыргызстан
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Солнечный | Узбекистан
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Аист | Орехово-Зуево
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Кварц | Подольск
+ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Кварц | Подольск
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Авто", Авто Плюс
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Авто", Авто 24
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Авто", Авто 24 (2)
@@ -1454,7 +1454,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Мул
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", grislytoe
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", ВсеТВ
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Kinowalk
-ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Legion
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Legion
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Video_Prokat
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", MovieToper
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", TimeToHorror
@@ -1487,7 +1487,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", TopMom
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", TopMoment Live
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Назад в СССР
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", InMuNa
-ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", VHS кино
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", VHS кино
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Cinema Time
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", IGROComp
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Kycman
@@ -1512,8 +1512,8 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Эра
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", АPRICUS
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Видеокассета
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Фильмоскоп
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Х-TV
-ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Kira_freak
+ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Х-TV
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Kira_freak
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кулинария", Кухня
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Кулинария", Кухня (2)
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кулинария", Kulinar
