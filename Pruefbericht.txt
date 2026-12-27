@@ -1,6 +1,6 @@
 Geprueft: 1703
-Erreichbar: 1119
-Nicht erreichbar: 584
+Erreichbar: 1104
+Nicht erreichbar: 599
 Sender in IBO Playlist: 1703
 Automatisch entfernte Sender: 0
 
@@ -258,14 +258,14 @@ NACHPRUEFUNG: #EXTINF:-1 tvg-id="HopeChannelGerman.de" tvg-logo="https://i.imgur
 ERREICHBAR: #EXTINF:-1 tvg-id="HSE.de" tvg-logo="https://i.imgur.com/IecRNCk.png" group-title="DE • 12 Sonstige",HSE
 ERREICHBAR: #EXTINF:-1 tvg-id="HSEExtra.de" tvg-logo="https://i.imgur.com/nvMpbip.png" group-title="DE • 12 Sonstige",HSE Extra
 ERREICHBAR: #EXTINF:-1 tvg-id="HSETrend.de" tvg-logo="https://i.imgur.com/qwh2urX.png" group-title="DE • 12 Sonstige",HSE Trend
-NACHPRUEFUNG: #EXTINF:-1 tvg-id="ImmaculataTV.ch" tvg-logo="https://i.imgur.com/8WsYVpt.png" group-title="DE • 12 Sonstige",Immaculata TV
+ERREICHBAR: #EXTINF:-1 tvg-id="ImmaculataTV.ch" tvg-logo="https://i.imgur.com/8WsYVpt.png" group-title="DE • 12 Sonstige",Immaculata TV
 ERREICHBAR: #EXTINF:-1 tvg-id="Juwelo.de" tvg-logo="https://i.imgur.com/vmX8Qin.png" group-title="DE • 12 Sonstige",Juwelo
 ERREICHBAR: #EXTINF:-1 tvg-id="Juwelo.it" tvg-logo="https://i.imgur.com/T3r1khc.png" group-title="DE • 12 Sonstige",Juwelo
 ERREICHBAR: #EXTINF:-1 tvg-id="KTV.at" tvg-logo="https://i.imgur.com/RYbR4Sf.png" group-title="DE • 12 Sonstige",K-TV
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="KaufBeiTV.de" tvg-logo="https://i.imgur.com/CVJWiM0.png" group-title="DE • 12 Sonstige",KaufBei TV
 ERREICHBAR: #EXTINF:-1 tvg-id="KITTV.at" tvg-logo="https://i.imgur.com/5rDo1Za.png" group-title="DE • 12 Sonstige",KIT-TV
 ERREICHBAR: #EXTINF:-1 tvg-id="KulturMD.de" tvg-logo="https://i.imgur.com/io7cJ1Z.png" group-title="DE • 12 Sonstige",KulturMD
-NACHPRUEFUNG: #EXTINF:-1 tvg-id="labor14.de" tvg-logo="https://www.tlm.de/assets/uploads/general/Sonstiges/LogoExt/_500xAUTO_crop_center-center_none/21labor14.jpg" group-title="DE • 12 Sonstige",labor14
+ERREICHBAR: #EXTINF:-1 tvg-id="labor14.de" tvg-logo="https://www.tlm.de/assets/uploads/general/Sonstiges/LogoExt/_500xAUTO_crop_center-center_none/21labor14.jpg" group-title="DE • 12 Sonstige",labor14
 ERREICHBAR: #EXTINF:-1 tvg-id="LightChannel.de" tvg-logo="https://i.imgur.com/0OmBlfE.png" group-title="DE • 12 Sonstige",Light Channel
 ERREICHBAR: #EXTINF:-1 tvg-id="Meteonews.ch" tvg-logo="https://i.imgur.com/YtYhbJD.png" group-title="DE • 12 Sonstige",Meteonews
 ERREICHBAR: #EXTINF:-1 tvg-id="ORFIII.at" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/ORF_III_Logo_Monochrom.svg/960px-ORF_III_Logo_Monochrom.svg.png" group-title="DE • 12 Sonstige",ORF III
@@ -451,7 +451,7 @@ ERREICHBAR: #EXTINF:-1 tvg-id="GuberniaSamara.ru" tvg-logo="https://i.imgur.com/
 ERREICHBAR: #EXTINF:-1 tvg-id="Ingushetia.ru" tvg-logo="https://i.imgur.com/Fw2Hkk4.png" group-title="RU • 01 Основные",Ingushetia
 ERREICHBAR: #EXTINF:-1 tvg-id="Istoki.ru" tvg-logo="https://istoki.tv/local/templates/istoki_new/img/logo.png" group-title="RU • 01 Основные",Istoki
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="Kavkaz24.ru" tvg-logo="https://i.imgur.com/DyJw1Pi.png" group-title="RU • 01 Основные",Kavkaz 24
-ERREICHBAR: #EXTINF:-1 tvg-id="KongressTV.ru" tvg-logo="https://tvcongress.ru/bitrix/templates/mbntheme/img/logo_tvc.svg" group-title="RU • 01 Основные",Kongress TV
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="KongressTV.ru" tvg-logo="https://tvcongress.ru/bitrix/templates/mbntheme/img/logo_tvc.svg" group-title="RU • 01 Основные",Kongress TV
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="KTK.kz" tvg-logo="https://i.imgur.com/BurrNTo.png" group-title="RU • 01 Основные",KTK (SD)
 ERREICHBAR: #EXTINF:-1 tvg-id="Kuban24.ru" tvg-logo="https://i.imgur.com/atzrXcz.png" group-title="RU • 01 Основные",Kuban 24
 ERREICHBAR: #EXTINF:-1 tvg-id="KurajTV.ru" tvg-logo="https://i.imgur.com/hZXBD9F.png" group-title="RU • 01 Основные",Kuraj-TV
@@ -602,7 +602,7 @@ NACHPRUEFUNG: #EXTINF:-1 tvg-id="AmediaPremium.ru" tvg-logo="https://i.imgur.com
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="Blokbaster.ru" tvg-logo="https://i.imgur.com/KcOi4Os.png" group-title="RU • 03 Фильмы",Blokbaster
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="Bolt.ru" tvg-logo="https://i.imgur.com/YdIHXOR.png" group-title="RU • 03 Фильмы",Bolt
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="Cinema.ru" tvg-logo="https://i.imgur.com/b5e9qUA.png" group-title="RU • 03 Фильмы",Cinema
-ERREICHBAR: #EXTINF:-1 tvg-id="CityEdenKinoAction.ru" tvg-logo="https://i.imgur.com/uuzuvD0.png" group-title="RU • 03 Фильмы",City Eden KinoAction
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="CityEdenKinoAction.ru" tvg-logo="https://i.imgur.com/uuzuvD0.png" group-title="RU • 03 Фильмы",City Eden KinoAction
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="CityEdenKinoArt.ru" tvg-logo="https://i.imgur.com/67CWCtz.png" group-title="RU • 03 Фильмы",City Eden KinoArt
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="CityEdenKinoAsia.ru" tvg-logo="https://i.imgur.com/gaket4B.png" group-title="RU • 03 Фильмы",City Eden KinoAsia
 ERREICHBAR: #EXTINF:-1 tvg-id="CityEdenKinoDetektiv.ru" tvg-logo="https://i.imgur.com/9rKHwBV.png" group-title="RU • 03 Фильмы",City Eden KinoDetektiv
@@ -715,7 +715,7 @@ NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы", Киносвид�
 ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", Киносемья
 ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", Киносемья (3)
 ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", Киноман
-ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", КиноМеню
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы", КиноМеню
 ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", Родное кино
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы", Родное кино (3)
 ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", Наше новое кино
@@ -728,7 +728,7 @@ NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы", Иллюзион+
 ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", Всё ТВ HD
 ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", Индийское кино
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы", Еврокино
-ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", Советское кино
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы", Советское кино
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы", Хит
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы", Bolt
 ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", Bollywood
@@ -736,7 +736,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", Техно 24 Т24
 ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", Арсенал
 ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", Арт
 ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", Классика Кино
-ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", Классика Кино (2)
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы", Классика Кино (2)
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы", Fresh Fantastic
 ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы" tvg-id="kinoseria" tvg-logo="https://ngrch.github.io/iptv/logos/kinoseria.png", Киносерия
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы" tvg-id="kinoseria" tvg-logo="https://ngrch.github.io/iptv/logos/kinoseria.png", Киносерия (2)
@@ -748,7 +748,7 @@ NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы", Amedia Premium
 ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", НТВ Сериал
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы", НТВ Сериал (2)
 ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", Star Cinema
-ERREICHBAR: #EXTINF:-1 group-title="RU • 03 Фильмы", Киносезон
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы", Киносезон
 ERREICHBAR: #EXTINF:-0 group-title="RU • 03 Фильмы", Пёс
 ERREICHBAR: #EXTINF:-0 group-title="RU • 03 Фильмы", Скорая помощь
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 03 Фильмы", TV12
@@ -828,7 +828,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 05 Спорт", Спорт
 ERREICHBAR: #EXTINF:-1 group-title="RU • 05 Спорт", Viju+ Sport
 ERREICHBAR: #EXTINF:-1 group-title="RU • 05 Спорт", MMA (2)
 ERREICHBAR: #EXTINF:-1 group-title="RU • 05 Спорт", КХЛ KHL 
-ERREICHBAR: #EXTINF:-1 group-title="RU • 05 Спорт", Мото Драйв
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 05 Спорт", Мото Драйв
 ERREICHBAR: #EXTINF:-1 group-title="RU • 05 Спорт", Trace Sport Stars
 ERREICHBAR: #EXTINF:-1 group-title="RU • 05 Спорт", WWE
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="Ani.ru" tvg-logo="https://i.imgur.com/i2AP0hp.png" group-title="RU • 06 Детские",Ani
@@ -1032,8 +1032,8 @@ ERREICHBAR: #EXTINF:-0 group-title="RU • 09 Документальные", С�
 ERREICHBAR: #EXTINF:-1 group-title="RU • 09 Документальные", Неизвестная Россия
 ERREICHBAR: #EXTINF:-1 group-title="RU • 09 Документальные", Неизвестная Россия (2)
 ERREICHBAR: #EXTINF:-1 group-title="RU • 09 Документальные", Конгресс
-ERREICHBAR: #EXTINF:-1 group-title="RU • 09 Документальные", Конгресс (2)
-ERREICHBAR: #EXTINF:-1 group-title="RU • 09 Документальные", Аква
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 09 Документальные", Конгресс (2)
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 09 Документальные", Аква
 ERREICHBAR: #EXTINF:-1 group-title="RU • 09 Документальные", ПРНК
 ERREICHBAR: #EXTINF:-1 group-title="RU • 09 Документальные", BRICS (2)
 ERREICHBAR: #EXTINF:-1 group-title="RU • 09 Документальные", BRICS (3)
@@ -1141,7 +1141,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", 10 ка
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", 10 канал (2) | Новокузнецк
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", 12 канал | Омск
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", 12 канал (2) | Омск
-ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", 12 канал (3) | Омск
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", 12 канал (3) | Омск
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Обком | Омск
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Омск ТВ | Омск
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Омск ТВ (2) | Омск
@@ -1227,7 +1227,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", РГВ�
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", РГВК (2) | Дагестан
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Среда | Дагестан
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Девятка | Киров
-ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Девятка (2) | Киров
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Девятка (2) | Киров
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Первый городской | Киров
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Дон 24 | Ростов-на-Дону
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Дон 24 (2) | Ростов-на-Дону
@@ -1248,7 +1248,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Куб�
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", РБК | Краснодарский край
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Сочи 24 | Краснодарский край
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Сочи 24 (2) | Краснодарский край
-ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", GLN 24 | Краснодарский край
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", GLN 24 | Краснодарский край
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Лен ТВ 24 (2) | Ленинградская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ВОТ | Липецкая область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ВОТ (2) | Липецкая область
@@ -1396,7 +1396,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Qazaqst
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", JTV | Казахстан
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Хабар 24 | Казахстан
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Новое | Казахстан
-ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Рика | Казахстан
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Рика | Казахстан
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", QazSport | Казахстан
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", QazSport (2) | Казахстан
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Грозный | Чеченская республика
@@ -1517,7 +1517,7 @@ NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Кинозалы Kinowalk", Kira
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кулинария", Кухня
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Кулинария", Кухня (2)
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кулинария", Kulinar
-ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Кулинария", Joy Cook
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Кулинария", Joy Cook
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Кулинария", Food Network
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Мода и стиль", НТВ Стиль
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Мода и стиль", Fashion
@@ -1546,7 +1546,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Природа и животные
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Природа и животные", Трофей
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Путешествия" tvg-id="viasat-explore" tvg-logo="https://ngrch.github.io/iptv/logos/viju_explore.png", Viju Explore (2)
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Путешествия", Dunyo bo'ylab
-ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Путешествия", Terra Incognita
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Путешествия", Terra Incognita
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Путешествия", Точка.РФ
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Путешествия", Точка.РФ (2)
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Путешествия", Приключения
@@ -1557,11 +1557,11 @@ NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Путешествия", Travel+
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Путешествия", Travel Channel
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Путешествия", Travel XP
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Путешествия", Точка Отрыва
-ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Путешествия", Неизвестная Планета
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Путешествия", Неизвестная Планета
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Путешествия", Глазами туриста
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Путешествия", Глазами туриста (2)
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Путешествия", The explorers
-ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Путешествия", Полет
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 11 Путешествия", Полет
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Религиозные", Союз
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Религиозные", МузСоюз
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Религиозные", Радость Моя
