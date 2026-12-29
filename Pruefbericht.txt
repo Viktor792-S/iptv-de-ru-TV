@@ -1,6 +1,6 @@
 Geprueft: 1703
-Erreichbar: 1114
-Nicht erreichbar: 589
+Erreichbar: 1067
+Nicht erreichbar: 636
 Sender in IBO Playlist: 1703
 Automatisch entfernte Sender: 0
 
@@ -100,27 +100,27 @@ ERREICHBAR: #EXTINF:-1 tvg-id="MTVCatfishTVShow.de" tvg-logo="https://i.imgur.co
 ERREICHBAR: #EXTINF:-1 tvg-id="MTVDating.de" tvg-logo="https://images.pluto.tv/channels/5caf330ea5068259a32320fd/colorLogoPNG.png" group-title="DE • 02 Unterhaltung",MTV Dating (DACH)
 ERREICHBAR: #EXTINF:-1 tvg-id="MTVPlutoTV.de" tvg-logo="https://images.pluto.tv/channels/5caf325764025859afdd6c4d/colorLogoPNG.png" group-title="DE • 02 Unterhaltung",MTV Pluto TV
 ERREICHBAR: #EXTINF:-1 tvg-id="MTVReality.de" tvg-logo="https://images.pluto.tv/channels/685136fb33a52de120bbb086/colorLogoPNG_1780303948285.png" group-title="DE • 02 Unterhaltung",MTV Reality (DACH)
-ERREICHBAR: #EXTINF:-1 tvg-id="MTVRidiculousness.de" tvg-logo="https://images.pluto.tv/channels/5f9847fd513250000728a9a5/colorLogoPNG.png" group-title="DE • 02 Unterhaltung",MTV Ridiculousness
-ERREICHBAR: #EXTINF:-1 tvg-id="MTVTeenMom.de" tvg-logo="https://images.pluto.tv/channels/5cffcf5686dfe15595fb3f56/colorLogoPNG_1750154727513.png" group-title="DE • 02 Unterhaltung",MTV Teen Mom (DACH)
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="MTVRidiculousness.de" tvg-logo="https://images.pluto.tv/channels/5f9847fd513250000728a9a5/colorLogoPNG.png" group-title="DE • 02 Unterhaltung",MTV Ridiculousness
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="MTVTeenMom.de" tvg-logo="https://images.pluto.tv/channels/5cffcf5686dfe15595fb3f56/colorLogoPNG_1750154727513.png" group-title="DE • 02 Unterhaltung",MTV Teen Mom (DACH)
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="MTVTheShores.de" tvg-logo="https://i.imgur.com/I2QM1Gd.png" group-title="DE • 02 Unterhaltung",MTV The Shores
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVCamp.de" tvg-logo="https://images.pluto.tv/channels/661801e871e8c30008a73f7b/colorLogoPNG.png" group-title="DE • 02 Unterhaltung",Pluto TV Camp
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVReality.de" tvg-logo="https://images.pluto.tv/channels/67ebc1b6432a0e406f141341/colorLogoPNG.png" group-title="DE • 02 Unterhaltung",Pluto TV Reality (DACH)
 ERREICHBAR: #EXTINF:-1 tvg-id="WDR1Live.de" tvg-logo="https://i.imgur.com/RbqDMYx.png" group-title="DE • 02 Unterhaltung",WDR 1 Live
 ERREICHBAR: #EXTINF:-1 tvg-id="ZeeOne.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png" group-title="DE • 02 Unterhaltung",Zee One (German)
-ERREICHBAR: #EXTINF:-1 tvg-id="MissionImpossible.de" tvg-logo="https://images.pluto.tv/channels/634fe5afece2e60007c9d8b8/colorLogoPNG.png" group-title="DE • 03 Filme",Mission Impossible (DACH)
-ERREICHBAR: #EXTINF:-1 tvg-id="Moviedome.us" tvg-logo="https://i.imgur.com/8c54ycg.png" group-title="DE • 03 Filme",Moviedome
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="MissionImpossible.de" tvg-logo="https://images.pluto.tv/channels/634fe5afece2e60007c9d8b8/colorLogoPNG.png" group-title="DE • 03 Filme",Mission Impossible (DACH)
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="Moviedome.us" tvg-logo="https://i.imgur.com/8c54ycg.png" group-title="DE • 03 Filme",Moviedome
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="MoviepilotTVmitPlutoTV.de" tvg-logo="https://images.pluto.tv/channels/65a67d572fac9c000835eb3a/colorLogoPNG.png" group-title="DE • 03 Filme",Moviepilot TV mit Pluto TV
-ERREICHBAR: #EXTINF:-1 tvg-id="MovieSphere.us" tvg-logo="https://i.imgur.com/0sfk3yp.png" group-title="DE • 03 Filme",MovieSphere (SD)
-ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVAction.de" tvg-logo="https://images.pluto.tv/channels/65004605110545000842035d/colorLogoPNG_1751356419664.png" group-title="DE • 03 Filme",Pluto TV Action (DACH)
-ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVBudTerence.de" tvg-logo="https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoPNG_1776936976930.png" group-title="DE • 03 Filme",Pluto TV Bud & Terence
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="MovieSphere.us" tvg-logo="https://i.imgur.com/0sfk3yp.png" group-title="DE • 03 Filme",MovieSphere (SD)
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVAction.de" tvg-logo="https://images.pluto.tv/channels/65004605110545000842035d/colorLogoPNG_1751356419664.png" group-title="DE • 03 Filme",Pluto TV Action (DACH)
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVBudTerence.de" tvg-logo="https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoPNG_1776936976930.png" group-title="DE • 03 Filme",Pluto TV Bud & Terence
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVFerneGalaxien.de" tvg-logo="https://images.pluto.tv/channels/68ada46d5190a45dc9c45af1/colorLogoPNG_1773754781519.png" group-title="DE • 03 Filme",Pluto TV Ferne Galaxien
-ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVHaialarm.de" tvg-logo="https://images.pluto.tv/channels/69b015c5d29cc97de7da4af8/colorLogoPNG_1779802132594.png" group-title="DE • 03 Filme",Pluto TV Haialarm
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVHaialarm.de" tvg-logo="https://images.pluto.tv/channels/69b015c5d29cc97de7da4af8/colorLogoPNG_1779802132594.png" group-title="DE • 03 Filme",Pluto TV Haialarm
 ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVHorror.de" tvg-logo="https://images.pluto.tv/channels/62f4f4b88157cf00075c22db/colorLogoPNG.png" group-title="DE • 03 Filme",Pluto TV Horror (DACH)
 ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVKultComedies.de" tvg-logo="https://images.pluto.tv/channels/66337de656fc840008ff7a65/colorLogoPNG.png" group-title="DE • 03 Filme",Pluto TV Kult Comedies
 ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVKultfilme.de" tvg-logo="https://i.imgur.com/RJhxl8t.png" group-title="DE • 03 Filme",Pluto TV Kultfilme
 ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVMovies.de" tvg-logo="https://i.imgur.com/XzAbXAn.png" group-title="DE • 03 Filme",Pluto TV Movies (DACH)
 ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVParanormal.de" tvg-logo="https://images.pluto.tv/channels/5f98487036af340008da1e37/colorLogoPNG.png" group-title="DE • 03 Filme",Pluto TV Paranormal (DACH)
-ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVRomance.de" tvg-logo="https://images.pluto.tv/channels/5dc287ce3086a20009f5024c/colorLogoPNG.png" group-title="DE • 03 Filme",Pluto TV Romance
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVRomance.de" tvg-logo="https://images.pluto.tv/channels/5dc287ce3086a20009f5024c/colorLogoPNG.png" group-title="DE • 03 Filme",Pluto TV Romance
 ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVStarTrek.de" tvg-logo="https://images.pluto.tv/channels/6152ee71bf99590007893a11/colorLogoPNG.png" group-title="DE • 03 Filme",Pluto TV Star Trek
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVWeihnachtenimSommer.de" tvg-logo="https://images.pluto.tv/channels/642ad072283aa4000806148c/colorLogoPNG.png" group-title="DE • 03 Filme",Pluto TV Weihnachten im Sommer
 ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVWestern.de" tvg-logo="https://images.pluto.tv/channels/630dd3b2605f140007e002f5/colorLogoPNG_1732030684562.png" group-title="DE • 03 Filme",Pluto TV Western (DACH)
@@ -132,66 +132,66 @@ NACHPRUEFUNG: #EXTINF:-1 tvg-id="RakutenTVDramaMovies.es" tvg-logo="https://i.im
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="RakutenTVDramaMovies.es" tvg-logo="https://i.imgur.com/Meew6eX.png" group-title="DE • 03 Filme",Rakuten TV Drama Movies (Germany)
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="RakutenTVTopMovies.es" tvg-logo="https://i.imgur.com/Meew6eX.png" group-title="DE • 03 Filme",Rakuten TV Top Movies (Germany)
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="ServusTV.at" tvg-logo="https://i.imgur.com/6W637Gn.png" group-title="DE • 03 Filme",ServusTV
-ERREICHBAR: #EXTINF:-1 tvg-id="StarTrekTheNextGeneration.de" tvg-logo="https://images.pluto.tv/channels/69776ce979545c21a1220bff/colorLogoPNG_1769434849537.png" group-title="DE • 03 Filme",Star Trek: The Next Generation (DACH)
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="StarTrekTheNextGeneration.de" tvg-logo="https://images.pluto.tv/channels/69776ce979545c21a1220bff/colorLogoPNG_1769434849537.png" group-title="DE • 03 Filme",Star Trek: The Next Generation (DACH)
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="StarTrekTheOriginalSeries.de" tvg-logo="https://images.pluto.tv/channels/69776b58036e883f39e5ab8a/colorLogoPNG_1769434091096.png" group-title="DE • 03 Filme",Star Trek: The Original Series (DACH)
-ERREICHBAR: #EXTINF:-1 tvg-id="90210.de" tvg-logo="https://i.imgur.com/xqo5PxO.png" group-title="DE • 04 Serien",90210
-ERREICHBAR: #EXTINF:-1 tvg-id="Awkward.de" tvg-logo="https://images.pluto.tv/channels/62bc1784120ba80007935aaa/colorLogoPNG.png" group-title="DE • 04 Serien",Awkward
-ERREICHBAR: #EXTINF:-1 tvg-id="BeverlyHills90210.de" tvg-logo="https://images.pluto.tv/channels/60afb576053df900076fa2f0/colorLogoPNG.png" group-title="DE • 04 Serien",Beverly Hills 90210
-ERREICHBAR: #EXTINF:-1 tvg-id="ChaosCity.us" tvg-logo="https://i.imgur.com/1UZNdRH.png" group-title="DE • 04 Serien",Chaos City
-ERREICHBAR: #EXTINF:-1 tvg-id="IcePilots.us" tvg-logo="https://i.imgur.com/F8GBYq3.png" group-title="DE • 04 Serien",Ice Pilots
-ERREICHBAR: #EXTINF:-1 tvg-id="McLeodsTochter.de" tvg-logo="https://images.pluto.tv/channels/66c6fcfc6838ee00085beb1a/colorLogoPNG.png" group-title="DE • 04 Serien",McLeods Tochter
-ERREICHBAR: #EXTINF:-1 tvg-id="PerryMason.de" tvg-logo="https://images.pluto.tv/channels/64eddc3485efec00085b0369/colorLogoPNG.png" group-title="DE • 04 Serien",Perry Mason
-ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVBritischeSerien.de" tvg-logo="https://images.pluto.tv/channels/677e5a3d7bffa6000808dbf2/colorLogoPNG.png" group-title="DE • 04 Serien",Pluto TV Britische Serien
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="90210.de" tvg-logo="https://i.imgur.com/xqo5PxO.png" group-title="DE • 04 Serien",90210
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="Awkward.de" tvg-logo="https://images.pluto.tv/channels/62bc1784120ba80007935aaa/colorLogoPNG.png" group-title="DE • 04 Serien",Awkward
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="BeverlyHills90210.de" tvg-logo="https://images.pluto.tv/channels/60afb576053df900076fa2f0/colorLogoPNG.png" group-title="DE • 04 Serien",Beverly Hills 90210
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="ChaosCity.us" tvg-logo="https://i.imgur.com/1UZNdRH.png" group-title="DE • 04 Serien",Chaos City
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="IcePilots.us" tvg-logo="https://i.imgur.com/F8GBYq3.png" group-title="DE • 04 Serien",Ice Pilots
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="McLeodsTochter.de" tvg-logo="https://images.pluto.tv/channels/66c6fcfc6838ee00085beb1a/colorLogoPNG.png" group-title="DE • 04 Serien",McLeods Tochter
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="PerryMason.de" tvg-logo="https://images.pluto.tv/channels/64eddc3485efec00085b0369/colorLogoPNG.png" group-title="DE • 04 Serien",Perry Mason
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVBritischeSerien.de" tvg-logo="https://images.pluto.tv/channels/677e5a3d7bffa6000808dbf2/colorLogoPNG.png" group-title="DE • 04 Serien",Pluto TV Britische Serien
 ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVCrime.de" tvg-logo="https://i.imgur.com/QwEpDY9.png" group-title="DE • 04 Serien",Pluto TV Crime (DACH)
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVHistorischeSerien.de" tvg-logo="https://images.pluto.tv/channels/68ada3395190a45dc9c445cf/colorLogoPNG_1760957063422.png" group-title="DE • 04 Serien",Pluto TV Historische Serien
-ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVHorrorSerien.de" tvg-logo="https://images.pluto.tv/channels/67ff7d9c7fc25e0e72451bc9/colorLogoPNG_1749796239058.png" group-title="DE • 04 Serien",Pluto TV Horror-Serien
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVHorrorSerien.de" tvg-logo="https://images.pluto.tv/channels/67ff7d9c7fc25e0e72451bc9/colorLogoPNG_1749796239058.png" group-title="DE • 04 Serien",Pluto TV Horror-Serien
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVNordicCrime.de" tvg-logo="https://images.pluto.tv/channels/67d984408d8dc3d7754dccf2/colorLogoPNG_1746817551952.png" group-title="DE • 04 Serien",Pluto TV Nordic Crime
-ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVPolizeiserien.de" tvg-logo="https://images.pluto.tv/channels/64be64445dc166000899ce75/colorLogoPNG_1753350668041.png" group-title="DE • 04 Serien",Pluto TV Polizeiserien
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVPolizeiserien.de" tvg-logo="https://images.pluto.tv/channels/64be64445dc166000899ce75/colorLogoPNG_1753350668041.png" group-title="DE • 04 Serien",Pluto TV Polizeiserien
 ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVSciFi.de" tvg-logo="https://images.pluto.tv/channels/60ed498c4248a400077c0b9d/colorLogoPNG.png" group-title="DE • 04 Serien",Pluto TV Sci-Fi (DACH)
-ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVSerie.de" tvg-logo="https://i.imgur.com/u3c80e8.png" group-title="DE • 04 Serien",Pluto TV Serie (DACH)
-ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVSitcoms.de" tvg-logo="https://i.imgur.com/YzrUL8P.png" group-title="DE • 04 Serien",Pluto TV Sitcoms (DACH)
-ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVTrueCrime.de" tvg-logo="https://images.pluto.tv/channels/615333098185f00008715a56/colorLogoPNG.png" group-title="DE • 04 Serien",Pluto TV True Crime (DACH)
-ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVWesternSerien.de" tvg-logo="https://images.pluto.tv/channels/682453215c646751955e1204/colorLogoPNG_1758265241676.png" group-title="DE • 04 Serien",Pluto TV Western Serien
-ERREICHBAR: #EXTINF:-1 tvg-id="TheLWordWennFrauenlieben.de" tvg-logo="https://images.pluto.tv/channels/68d2759a59fd82da3226492d/colorLogoPNG_1769617985920.png" group-title="DE • 04 Serien",The L Word – Wenn Frauen lieben
-ERREICHBAR: #EXTINF:-1 tvg-id="DAZNDartsxPlutoTV.de" tvg-logo="https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png" group-title="DE • 05 Sport",DAZN Darts x Pluto TV
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVSerie.de" tvg-logo="https://i.imgur.com/u3c80e8.png" group-title="DE • 04 Serien",Pluto TV Serie (DACH)
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVSitcoms.de" tvg-logo="https://i.imgur.com/YzrUL8P.png" group-title="DE • 04 Serien",Pluto TV Sitcoms (DACH)
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVTrueCrime.de" tvg-logo="https://images.pluto.tv/channels/615333098185f00008715a56/colorLogoPNG.png" group-title="DE • 04 Serien",Pluto TV True Crime (DACH)
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVWesternSerien.de" tvg-logo="https://images.pluto.tv/channels/682453215c646751955e1204/colorLogoPNG_1758265241676.png" group-title="DE • 04 Serien",Pluto TV Western Serien
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="TheLWordWennFrauenlieben.de" tvg-logo="https://images.pluto.tv/channels/68d2759a59fd82da3226492d/colorLogoPNG_1769617985920.png" group-title="DE • 04 Serien",The L Word – Wenn Frauen lieben
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="DAZNDartsxPlutoTV.de" tvg-logo="https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png" group-title="DE • 05 Sport",DAZN Darts x Pluto TV
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="DAZNHandballxPlutoTV.de" tvg-logo="https://images.pluto.tv/channels/6683f7fe36a2f9000804940c/colorLogoPNG.png" group-title="DE • 05 Sport",DAZN Handball x Pluto TV
-ERREICHBAR: #EXTINF:-1 tvg-id="DAZNHeldinnenxPlutoTV.de" tvg-logo="https://images.pluto.tv/channels/64afe50c5dc16600087f3227/colorLogoPNG.png" group-title="DE • 05 Sport",DAZN Heldinnen x Pluto TV
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="DAZNHeldinnenxPlutoTV.de" tvg-logo="https://images.pluto.tv/channels/64afe50c5dc16600087f3227/colorLogoPNG.png" group-title="DE • 05 Sport",DAZN Heldinnen x Pluto TV
 ERREICHBAR: #EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg" group-title="DE • 05 Sport",FIFA+ (German)
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="K19.at" tvg-logo="https://i.imgur.com/l4atkvs.png" group-title="DE • 05 Sport",K19
 ERREICHBAR: #EXTINF:-1 tvg-id="MoreThanSportsTV.de" tvg-logo="https://i.imgur.com/SLrjImc.png" group-title="DE • 05 Sport",More Than Sports TV
-ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVSnooker900.de" tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png" group-title="DE • 05 Sport",Pluto TV Snooker 900 (DACH)
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVSnooker900.de" tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png" group-title="DE • 05 Sport",Pluto TV Snooker 900 (DACH)
 ERREICHBAR: #EXTINF:-1 tvg-id="RedBullTV.at" tvg-logo="https://i.postimg.cc/8c78JM28/image.png" group-title="DE • 05 Sport",Red Bull TV (DE)
 ERREICHBAR: #EXTINF:-1 tvg-id="Strongman.us" tvg-logo="https://i.imgur.com/bVQBF6R.png" group-title="DE • 05 Sport",Strongman (Germany)
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="TheCyclingChannel.at" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpbjHW_j4DfsuAn4278ebtzhibMvY7KSOyow&s" group-title="DE • 05 Sport",The Cycling Channel
 ERREICHBAR: #EXTINF:-1 tvg-id="WorldofFreesports.de" tvg-logo="https://i.imgur.com/lta5Mog.png" group-title="DE • 05 Sport",World of Freesports (Poland)
 ERREICHBAR: #EXTINF:-1 tvg-id="WorldofFreesports.de" tvg-logo="https://i.imgur.com/lta5Mog.png" group-title="DE • 05 Sport",World of Freesports (SD)
-ERREICHBAR: #EXTINF:-1 tvg-id="WorldPokerTour.us" tvg-logo="https://i.imgur.com/98kLMjj.png" group-title="DE • 05 Sport",World Poker Tour (Germany)
-ERREICHBAR: #EXTINF:-1 tvg-id="ComedyCentralSouthPark.de" tvg-logo="https://images.pluto.tv/channels/60c716084d842c00085f6e64/colorLogoPNG_1748434979824.png" group-title="DE • 06 Kinder",Comedy Central South Park
-ERREICHBAR: #EXTINF:-1 tvg-id="DrakeJosh.de" tvg-logo="https://images.pluto.tv/channels/65a67c494a10d800085cab06/colorLogoPNG.png" group-title="DE • 06 Kinder",Drake & Josh
-ERREICHBAR: #EXTINF:-1 tvg-id="iCarly.de" tvg-logo="https://images.pluto.tv/channels/5e8b580a233dc90007f0cb9d/colorLogoPNG.png" group-title="DE • 06 Kinder",iCarly (DACH)
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="WorldPokerTour.us" tvg-logo="https://i.imgur.com/98kLMjj.png" group-title="DE • 05 Sport",World Poker Tour (Germany)
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="ComedyCentralSouthPark.de" tvg-logo="https://images.pluto.tv/channels/60c716084d842c00085f6e64/colorLogoPNG_1748434979824.png" group-title="DE • 06 Kinder",Comedy Central South Park
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="DrakeJosh.de" tvg-logo="https://images.pluto.tv/channels/65a67c494a10d800085cab06/colorLogoPNG.png" group-title="DE • 06 Kinder",Drake & Josh
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="iCarly.de" tvg-logo="https://images.pluto.tv/channels/5e8b580a233dc90007f0cb9d/colorLogoPNG.png" group-title="DE • 06 Kinder",iCarly (DACH)
 ERREICHBAR: #EXTINF:-1 tvg-id="Naruto.us" tvg-logo="https://i.imgur.com/M8X3Kvc.png" group-title="DE • 06 Kinder",Naruto (Germany)
 ERREICHBAR: #EXTINF:-1 tvg-id="NickJrClub.de" tvg-logo="https://images.pluto.tv/channels/67f3eb1c443f0671bc03ece8/colorLogoPNG_1748329104247.png" group-title="DE • 06 Kinder",Nick Jr. Club
 ERREICHBAR: #EXTINF:-1 tvg-id="Nickelodeon.de" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="DE • 06 Kinder",Nickelodeon
-ERREICHBAR: #EXTINF:-1 tvg-id="NickelodeonClassics.de" tvg-logo="https://images.pluto.tv/channels/67f3eb800a1beb98767ca748/colorLogoPNG_1749200817646.png" group-title="DE • 06 Kinder",Nickelodeon Classics
-ERREICHBAR: #EXTINF:-1 tvg-id="NickelodeonTeen.de" tvg-logo="https://images.pluto.tv/channels/5f0d668b872e4400073acc68/colorLogoPNG_1750753617970.png" group-title="DE • 06 Kinder",Nickelodeon Teen
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="NickelodeonClassics.de" tvg-logo="https://images.pluto.tv/channels/67f3eb800a1beb98767ca748/colorLogoPNG_1749200817646.png" group-title="DE • 06 Kinder",Nickelodeon Classics
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="NickelodeonTeen.de" tvg-logo="https://images.pluto.tv/channels/5f0d668b872e4400073acc68/colorLogoPNG_1750753617970.png" group-title="DE • 06 Kinder",Nickelodeon Teen
 ERREICHBAR: #EXTINF:-1 tvg-id="NickelodeonToons.de" tvg-logo="https://images.pluto.tv/channels/5ede448d3d50590007a4419e/colorLogoPNG_1750753703285.png" group-title="DE • 06 Kinder",Nickelodeon Toons
 ERREICHBAR: #EXTINF:-1 tvg-id="ORFKids.at" tvg-logo="https://i.imgur.com/Zxuah2b.png" group-title="DE • 06 Kinder",ORF Kids
 ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVAdultAnimation.de" tvg-logo="https://images.pluto.tv/channels/67f68bd2135aeda9ddf0ef54/colorLogoPNG_1746816413112.png" group-title="DE • 06 Kinder",Pluto TV Adult Animation
-ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVAnime.de" tvg-logo="https://images.pluto.tv/channels/608181d420fc8500075f612a/colorLogoPNG_1747395463053.png" group-title="DE • 06 Kinder",Pluto TV Anime (DACH)
-ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVStarTrekAnimation.de" tvg-logo="https://images.pluto.tv/channels/69492467ae33e24d916e56cf/colorLogoPNG_1770896970638.png" group-title="DE • 06 Kinder",Pluto TV Star Trek: Animation
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVAnime.de" tvg-logo="https://images.pluto.tv/channels/608181d420fc8500075f612a/colorLogoPNG_1747395463053.png" group-title="DE • 06 Kinder",Pluto TV Anime (DACH)
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVStarTrekAnimation.de" tvg-logo="https://images.pluto.tv/channels/69492467ae33e24d916e56cf/colorLogoPNG_1770896970638.png" group-title="DE • 06 Kinder",Pluto TV Star Trek: Animation
 ERREICHBAR: #EXTINF:-1 tvg-id="RiC.de" tvg-logo="https://i.imgur.com/4wMZ8Em.png" group-title="DE • 06 Kinder",RiC
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="SouthParkArmageddon.de" tvg-logo="https://images.pluto.tv/channels/660c010ce8fba800084f0697/colorLogoPNG.png" group-title="DE • 06 Kinder",South Park Armageddon
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="SouthParkRocks.de" tvg-logo="https://images.pluto.tv/channels/664f12bb3d173b0008168c1f/colorLogoPNG.png" group-title="DE • 06 Kinder",South Park Rocks!
 ERREICHBAR: #EXTINF:-1 tvg-id="SouthParkButtersCollection.de" tvg-logo="https://images.pluto.tv/channels/646b14a0e94c3800082a8d3a/colorLogoPNG.png" group-title="DE • 06 Kinder",South Park: Butters Collection
 ERREICHBAR: #EXTINF:-1 tvg-id="SouthParkCartmanCollection.de" tvg-logo="https://images.pluto.tv/channels/646b14747cb4b1000875724d/colorLogoPNG.png" group-title="DE • 06 Kinder",South Park: Cartman Collection
-ERREICHBAR: #EXTINF:-1 tvg-id="SouthParkKennyCollection.de" tvg-logo="https://images.pluto.tv/channels/646b1404ee6a2f00082b5d66/colorLogoPNG.png" group-title="DE • 06 Kinder",South Park: Kenny Collection
-ERREICHBAR: #EXTINF:-1 tvg-id="SouthParkKyleCollection.de" tvg-logo="https://images.pluto.tv/channels/646b14d0e1979c0008915a09/colorLogoPNG.png" group-title="DE • 06 Kinder",South Park: Kyle Collection
-ERREICHBAR: #EXTINF:-1 tvg-id="SouthParkOriginalVersion.de" tvg-logo="https://images.pluto.tv/channels/646b150a15939400089e2702/colorLogoPNG.png" group-title="DE • 06 Kinder",South Park: Original Version
-ERREICHBAR: #EXTINF:-1 tvg-id="SouthParkStanCollection.de" tvg-logo="https://images.pluto.tv/channels/646b1438e94c3800082a8cff/colorLogoPNG.png" group-title="DE • 06 Kinder",South Park: Stan Collection
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="SouthParkKennyCollection.de" tvg-logo="https://images.pluto.tv/channels/646b1404ee6a2f00082b5d66/colorLogoPNG.png" group-title="DE • 06 Kinder",South Park: Kenny Collection
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="SouthParkKyleCollection.de" tvg-logo="https://images.pluto.tv/channels/646b14d0e1979c0008915a09/colorLogoPNG.png" group-title="DE • 06 Kinder",South Park: Kyle Collection
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="SouthParkOriginalVersion.de" tvg-logo="https://images.pluto.tv/channels/646b150a15939400089e2702/colorLogoPNG.png" group-title="DE • 06 Kinder",South Park: Original Version
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="SouthParkStanCollection.de" tvg-logo="https://images.pluto.tv/channels/646b1438e94c3800082a8cff/colorLogoPNG.png" group-title="DE • 06 Kinder",South Park: Stan Collection
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="SouthParkStarsSternchen.de" tvg-logo="https://images.pluto.tv/channels/664f0d373d173b0008164948/colorLogoPNG.png" group-title="DE • 06 Kinder",South Park: Stars & Sternchen
-ERREICHBAR: #EXTINF:-1 tvg-id="SpongeBobSchwammkopf.de" tvg-logo="https://i.imgur.com/NIsgNvI.png" group-title="DE • 06 Kinder",SpongeBob Schwammkopf
-ERREICHBAR: #EXTINF:-1 tvg-id="TotallyTurtles.de" tvg-logo="https://images.pluto.tv/channels/5d6792bd6be2998ad0ccce30/colorLogoPNG.png" group-title="DE • 06 Kinder",Totally Turtles (DACH)
-ERREICHBAR: #EXTINF:-1 tvg-id="EuronewsGerman.fr" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="DE • 07 Nachrichten",Euronews German
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="SpongeBobSchwammkopf.de" tvg-logo="https://i.imgur.com/NIsgNvI.png" group-title="DE • 06 Kinder",SpongeBob Schwammkopf
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="TotallyTurtles.de" tvg-logo="https://images.pluto.tv/channels/5d6792bd6be2998ad0ccce30/colorLogoPNG.png" group-title="DE • 06 Kinder",Totally Turtles (DACH)
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="EuronewsGerman.fr" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="DE • 07 Nachrichten",Euronews German
 ERREICHBAR: #EXTINF:-1 tvg-id="Nachrichten360.de" tvg-logo="https://i.imgur.com/CwxYslK.png" group-title="DE • 07 Nachrichten",Nachrichten 360
 ERREICHBAR: #EXTINF:-1 tvg-id="RTDE.de" tvg-logo="https://i.imgur.com/v1PIbB2.png" group-title="DE • 07 Nachrichten",RT DE
 ERREICHBAR: #EXTINF:-1 tvg-id="AntenneKaernten.at" tvg-logo="https://i.imgur.com/nUKFDsb.jpeg" group-title="DE • 08 Musik",Antenne Kaernten
@@ -199,7 +199,7 @@ ERREICHBAR: #EXTINF:-1 tvg-id="AntenneSteiermark.at" tvg-logo="https://i.imgur.c
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="AntenneVorarlberg.at" tvg-logo="https://i.imgur.com/GW750Zc.png" group-title="DE • 08 Musik",Antenne Vorarlberg
 ERREICHBAR: #EXTINF:-1 tvg-id="BibelTVMusik.de" tvg-logo="https://i.imgur.com/yIqOcP5.png" group-title="DE • 08 Musik",Bibel TV Musik
 ERREICHBAR: #EXTINF:-1 tvg-id="DASDING908.de" tvg-logo="https://i.imgur.com/BmklHs8.png" group-title="DE • 08 Musik",DASDING 90.8
-ERREICHBAR: #EXTINF:-1 tvg-id="DeluxeLounge.de" tvg-logo="https://i.imgur.com/pgCA35z.png" group-title="DE • 08 Musik",Deluxe Lounge
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="DeluxeLounge.de" tvg-logo="https://i.imgur.com/pgCA35z.png" group-title="DE • 08 Musik",Deluxe Lounge
 ERREICHBAR: #EXTINF:-1 tvg-id="DeluxeMusic.de" tvg-logo="https://i.imgur.com/HimuPPb.png" group-title="DE • 08 Musik",Deluxe Music
 ERREICHBAR: #EXTINF:-1 tvg-id="DMF.de" tvg-logo="https://i.imgur.com/sJaBU7X.jpeg" group-title="DE • 08 Musik",DMF
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="FinestTV.de" tvg-logo="https://i.imgur.com/1uoP10V.png" group-title="DE • 08 Musik",Finest TV
@@ -226,18 +226,18 @@ ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVAnimals.de" tvg-logo="https://i.imgur.com/
 ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVExplore.de" tvg-logo="https://i.imgur.com/Fhrcxje.png" group-title="DE • 09 Dokumentation",Pluto TV Explore
 ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVHistory.de" tvg-logo="https://images.pluto.tv/channels/5d767b1c126c65d0a307355f/colorLogoPNG.png" group-title="DE • 09 Dokumentation",Pluto TV History (DACH)
 ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVMystery.de" tvg-logo="https://i.imgur.com/oXpLEXI.png" group-title="DE • 09 Dokumentation",Pluto TV Mystery
-ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVNature.de" tvg-logo="https://i.imgur.com/PtWUmss.png" group-title="DE • 09 Dokumentation",Pluto TV Nature
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVNature.de" tvg-logo="https://i.imgur.com/PtWUmss.png" group-title="DE • 09 Dokumentation",Pluto TV Nature
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVReportagen.de" tvg-logo="https://images.pluto.tv/channels/68ada3edf84960586ad31c7d/colorLogoPNG_1760078189640.png" group-title="DE • 09 Dokumentation",Pluto TV Reportagen
-ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVScience.de" tvg-logo="https://images.pluto.tv/channels/5d767b4889bca2ce7b73ef2e/colorLogoPNG.png" group-title="DE • 09 Dokumentation",Pluto TV Science (DACH)
-ERREICHBAR: #EXTINF:-1 tvg-id="PlutoTVSpace.de" tvg-logo="https://i.imgur.com/hQwS3ui.png" group-title="DE • 09 Dokumentation",Pluto TV Space (DACH)
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVScience.de" tvg-logo="https://images.pluto.tv/channels/5d767b4889bca2ce7b73ef2e/colorLogoPNG.png" group-title="DE • 09 Dokumentation",Pluto TV Science (DACH)
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="PlutoTVSpace.de" tvg-logo="https://i.imgur.com/hQwS3ui.png" group-title="DE • 09 Dokumentation",Pluto TV Space (DACH)
 ERREICHBAR: #EXTINF:-1 tvg-id="TerraMaterWILD.de" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/terramaterwild_white.png" group-title="DE • 09 Dokumentation",Terra Mater WILD (German)
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="123tv.de" tvg-logo="https://i.imgur.com/slSUDNX.png" group-title="DE • 12 Sonstige",1-2-3.tv
 ERREICHBAR: #EXTINF:-1 tvg-id="AlexBerlin.de" tvg-logo="https://i.imgur.com/eTmHk4e.png" group-title="DE • 12 Sonstige",Alex Berlin
-ERREICHBAR: #EXTINF:-1 tvg-id="AllehassenChris.de" tvg-logo="https://images.pluto.tv/channels/622f6e1e2792150007e0b2ff/colorLogoPNG.png" group-title="DE • 12 Sonstige",Alle hassen Chris
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="AllehassenChris.de" tvg-logo="https://images.pluto.tv/channels/622f6e1e2792150007e0b2ff/colorLogoPNG.png" group-title="DE • 12 Sonstige",Alle hassen Chris
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="ANIMALKINGDOM.de" tvg-logo="" group-title="DE • 12 Sonstige",ANIMAL KINGDOM
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="AristoTV.de" tvg-logo="https://i.imgur.com/DLVjeno.png" group-title="DE • 12 Sonstige",Aristo TV
-ERREICHBAR: #EXTINF:-1 tvg-id="BBCTravel.us" tvg-logo="https://i.imgur.com/QiuYWs9.png" group-title="DE • 12 Sonstige",BBC Travel
-ERREICHBAR: #EXTINF:-1 tvg-id="Becker.de" tvg-logo="https://images.pluto.tv/channels/630348a54c48ce00077eb6c7/colorLogoPNG.png" group-title="DE • 12 Sonstige",Becker
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="BBCTravel.us" tvg-logo="https://i.imgur.com/QiuYWs9.png" group-title="DE • 12 Sonstige",BBC Travel
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="Becker.de" tvg-logo="https://images.pluto.tv/channels/630348a54c48ce00077eb6c7/colorLogoPNG.png" group-title="DE • 12 Sonstige",Becker
 ERREICHBAR: #EXTINF:-1 tvg-id="BibelTV.de" tvg-logo="https://i.imgur.com/RLwmrk3.png" group-title="DE • 12 Sonstige",Bibel TV
 ERREICHBAR: #EXTINF:-1 tvg-id="BibelTVImpuls.de" tvg-logo="https://i.imgur.com/k4tbW3W.png" group-title="DE • 12 Sonstige",Bibel TV Impuls
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="BLKRegionalTV.de" tvg-logo="https://i.imgur.com/JLgnPG1.png" group-title="DE • 12 Sonstige",BLK Regional TV
@@ -265,7 +265,7 @@ ERREICHBAR: #EXTINF:-1 tvg-id="KTV.at" tvg-logo="https://i.imgur.com/RYbR4Sf.png
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="KaufBeiTV.de" tvg-logo="https://i.imgur.com/CVJWiM0.png" group-title="DE • 12 Sonstige",KaufBei TV
 ERREICHBAR: #EXTINF:-1 tvg-id="KITTV.at" tvg-logo="https://i.imgur.com/5rDo1Za.png" group-title="DE • 12 Sonstige",KIT-TV
 ERREICHBAR: #EXTINF:-1 tvg-id="KulturMD.de" tvg-logo="https://i.imgur.com/io7cJ1Z.png" group-title="DE • 12 Sonstige",KulturMD
-ERREICHBAR: #EXTINF:-1 tvg-id="labor14.de" tvg-logo="https://www.tlm.de/assets/uploads/general/Sonstiges/LogoExt/_500xAUTO_crop_center-center_none/21labor14.jpg" group-title="DE • 12 Sonstige",labor14
+NACHPRUEFUNG: #EXTINF:-1 tvg-id="labor14.de" tvg-logo="https://www.tlm.de/assets/uploads/general/Sonstiges/LogoExt/_500xAUTO_crop_center-center_none/21labor14.jpg" group-title="DE • 12 Sonstige",labor14
 ERREICHBAR: #EXTINF:-1 tvg-id="LightChannel.de" tvg-logo="https://i.imgur.com/0OmBlfE.png" group-title="DE • 12 Sonstige",Light Channel
 ERREICHBAR: #EXTINF:-1 tvg-id="Meteonews.ch" tvg-logo="https://i.imgur.com/YtYhbJD.png" group-title="DE • 12 Sonstige",Meteonews
 ERREICHBAR: #EXTINF:-1 tvg-id="ORFIII.at" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/ORF_III_Logo_Monochrom.svg/960px-ORF_III_Logo_Monochrom.svg.png" group-title="DE • 12 Sonstige",ORF III
@@ -327,7 +327,7 @@ NACHPRUEFUNG: #EXTINF:-1 tvg-id="Studio47.de" tvg-logo="https://i.imgur.com/xCiU
 ERREICHBAR: #EXTINF:-1 tvg-id="SWR3VisualRadio.de" tvg-logo="https://i.imgur.com/PxSgxRO.jpg" group-title="DE • 12 Sonstige",SWR 3 Visual Radio
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="SWRFernsehenBadenWurttemberg.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png" group-title="DE • 12 Sonstige",SWR Fernsehen Baden-Wurttemberg
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="SWRFernsehenRheinlandPfalz.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png" group-title="DE • 12 Sonstige",SWR Fernsehen Rheinland-Pfalz
-NACHPRUEFUNG: #EXTINF:-1 tvg-id="SYFY.de" tvg-logo="https://i.imgur.com/4fMWhUE.png" group-title="DE • 12 Sonstige",SYFY
+ERREICHBAR: #EXTINF:-1 tvg-id="SYFY.de" tvg-logo="https://i.imgur.com/4fMWhUE.png" group-title="DE • 12 Sonstige",SYFY
 ERREICHBAR: #EXTINF:-1 tvg-id="tagesschau24.de" tvg-logo="https://i.imgur.com/LH0Gctv.png" group-title="DE • 12 Sonstige",tagesschau24
 ERREICHBAR: #EXTINF:-1 tvg-id="TakeshisCastle.de" tvg-logo="https://i.imgur.com/KuK72kL.png" group-title="DE • 12 Sonstige",Takeshi's Castle
 NACHPRUEFUNG: #EXTINF:-1 tvg-id="Tastemade.us" tvg-logo="https://i.imgur.com/xP7Ehn8.png" group-title="DE • 12 Sonstige",Tastemade (Germany)
@@ -888,7 +888,7 @@ NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 06 Детские", Nickelodeon (2)
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 06 Детские", Nick Jr.
 ERREICHBAR: #EXTINF:-1 group-title="RU • 06 Детские", Смайл
 ERREICHBAR: #EXTINF:-1 group-title="RU • 06 Детские", Смайл (2)
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 06 Детские", Cartoon Network
+ERREICHBAR: #EXTINF:-1 group-title="RU • 06 Детские", Cartoon Network
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 06 Детские", Cartoon Classics
 ERREICHBAR: #EXTINF:-1 group-title="RU • 06 Детские", Шаян
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 06 Детские", Шаян (2)
@@ -1227,7 +1227,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", РГВ�
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", РГВК (2) | Дагестан
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Среда | Дагестан
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Девятка | Киров
-ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Девятка (2) | Киров
+NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Девятка (2) | Киров
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Первый городской | Киров
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Дон 24 | Ростов-на-Дону
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Дон 24 (2) | Ростов-на-Дону
@@ -1303,7 +1303,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Тве�
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Тверской проспект (2) | Тверская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Первый Тульский | Тульская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Первый Тульский (2) | Тульская область
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Первый Псковский | Псковская область
+ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Первый Псковский | Псковская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ЯПервый | Ярославская область
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Городской телеканал | Ярославская область
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Городской телеканал (2) | Ярославская область
@@ -1381,7 +1381,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ТНВ 
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Татарстан 24
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", TMTV | Татарстан
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ЮТВ | Чувашия
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", ЮТВ (2) | Чувашия
+ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ЮТВ (2) | Чувашия
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Чаваш ЕН | Чувашия
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Юрган | Коми
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Ямал 1 | Ямало-Ненецкий АО
@@ -1403,7 +1403,7 @@ ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Гро�
 ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", ОшТВ | Кыргызстан
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Солнечный | Узбекистан
 NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Аист | Орехово-Зуево
-NACHPRUEFUNG: #EXTINF:-1 group-title="RU • 10 Региональные", Кварц | Подольск
+ERREICHBAR: #EXTINF:-1 group-title="RU • 10 Региональные", Кварц | Подольск
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Авто", Авто Плюс
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Авто", Авто 24
 ERREICHBAR: #EXTINF:-1 group-title="RU • 11 Авто", Авто 24 (2)
